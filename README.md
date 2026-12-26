@@ -70,4 +70,4 @@ Original portfolio analysis code only: MIT, copyright 2026 Farinam Foghi ([LICEN
 ## Links
 [Interactive case study](https://reasonandresult.com/case-studies/latticenorth-customer-retention/) · [Farinam Lab on PyPI](https://pypi.org/project/farinam-lab/)
 
-Kaggle release is pending. The complete data and analysis are available in this repository.
+[Kaggle dataset (CC0 1.0)](https://www.kaggle.com/datasets/farinamfoghi/saas-retention-economics). The Kaggle notebook is pending a successful clean hosted run. The complete data and validated analysis are available in this repository.
