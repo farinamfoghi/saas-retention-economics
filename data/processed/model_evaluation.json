@@ -1,0 +1,62 @@
+{
+  "test_date": "2026-06-30",
+  "methods": {
+    "Business rule": {
+      "accounts": 614,
+      "churners": 49,
+      "prevalence": 0.07980456026058631,
+      "threshold": 0.10651102854332015,
+      "precision": 0.07865168539325842,
+      "recall": 0.42857142857142855,
+      "f1": 0.13291139240506328,
+      "roc_auc": 0.493173198482933,
+      "average_precision": 0.07929052059914465,
+      "brier": 0.07582471346758712,
+      "tn": 319,
+      "fp": 246,
+      "fn": 28,
+      "tp": 21
+    },
+    "Logistic regression": {
+      "accounts": 614,
+      "churners": 49,
+      "prevalence": 0.07980456026058631,
+      "threshold": 0.1813606269470846,
+      "precision": 0.14545454545454545,
+      "recall": 0.16326530612244897,
+      "f1": 0.15384615384615385,
+      "roc_auc": 0.593823370055987,
+      "average_precision": 0.12612838615565114,
+      "brier": 0.07372362003683872,
+      "tn": 518,
+      "fp": 47,
+      "fn": 41,
+      "tp": 8
+    },
+    "Random forest": {
+      "accounts": 614,
+      "churners": 49,
+      "prevalence": 0.07980456026058631,
+      "threshold": 0.1223801874268118,
+      "precision": 0.1206896551724138,
+      "recall": 0.2857142857142857,
+      "f1": 0.1696969696969697,
+      "roc_auc": 0.5863102763229185,
+      "average_precision": 0.13494735594848511,
+      "brier": 0.07308567502507804,
+      "tn": 463,
+      "fp": 102,
+      "fn": 35,
+      "tp": 14
+    }
+  },
+  "selected": {
+    "method": "Random forest",
+    "mean_probability": 0.10315654494606094,
+    "constant_prevalence_brier": 0.07343579242220077,
+    "ap_bootstrap_95": [
+      0.0896309370866428,
+      0.2304926546561314
+    ]
+  }
+}

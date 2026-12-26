@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_rows": {
+    "accounts": 1700,
+    "subscriptions": 3221,
+    "monthly_usage": 33496,
+    "support_tickets": 18570,
+    "invoices": 18035,
+    "subscription_events": 4206,
+    "retention_interactions": 2080
+  },
+  "complete_churn_events": 515,
+  "annual_invoices_reconciled": 1810,
+  "users_over_licensed_seats": 136,
+  "missing_adoption_fields": 421,
+  "arr": 7969587.84
+}

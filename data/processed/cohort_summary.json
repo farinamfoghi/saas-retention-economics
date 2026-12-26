@@ -1,0 +1,26 @@
+{
+  "operational_date": "2026-09-30",
+  "paying_accounts": 1185,
+  "eligible_accounts": 644,
+  "total_mrr": 664132.32,
+  "total_arr": 7969587.84,
+  "annual_eligible": 102,
+  "snapshots": {
+    "Calibration": {
+      "rows": 467,
+      "positives": 51
+    },
+    "Test": {
+      "rows": 614,
+      "positives": 49
+    },
+    "Train": {
+      "rows": 6107,
+      "positives": 451
+    },
+    "Validation": {
+      "rows": 490,
+      "positives": 39
+    }
+  }
+}

@@ -1,0 +1,1186 @@
+account_id,snapshot_date,plan_type,billing_frequency,mrr_usd,days_until_renewal,renewal_date,signup_date,industry,company_size,region,acquisition_channel,eligible
+LN-0027,2026-09-30,Core,Monthly,259.55,,,2023-01-01,Business services,Small,West,Referral,True
+LN-0077,2026-09-30,Core,Monthly,273.67,,,2023-01-01,Field services,Small,West,Direct,True
+LN-0108,2026-09-30,Core,Monthly,286.26,,,2023-01-01,Business services,Small,Northeast,Partner,True
+LN-0137,2026-09-30,Scale,Monthly,1106.68,,,2023-01-01,Manufacturing,Mid-market,West,Direct,True
+LN-0159,2026-09-30,Core,Monthly,348.66,,,2023-01-01,Distribution,Mid-market,West,Self-serve,True
+LN-0177,2026-09-30,Core,Monthly,240.16,,,2023-01-01,Manufacturing,Small,South,Referral,True
+LN-0178,2026-09-30,Growth,Monthly,616.08,,,2023-01-01,Field services,Mid-market,South,Self-serve,True
+LN-0190,2026-09-30,Growth,Monthly,523.89,,,2023-01-01,Business services,Mid-market,West,Partner,True
+LN-0218,2026-09-30,Core,Monthly,247.39,,,2023-01-01,Manufacturing,Small,Northeast,Direct,True
+LN-0253,2026-09-30,Core,Monthly,259.5,,,2023-01-01,Manufacturing,Small,Central,Self-serve,True
+LN-0263,2026-09-30,Core,Monthly,306.33,,,2023-01-01,Business services,Small,South,Direct,True
+LN-0295,2026-09-30,Core,Monthly,266.65,,,2023-01-01,Business services,Small,Northeast,Referral,True
+LN-0296,2026-09-30,Core,Monthly,236.93,,,2023-01-01,Manufacturing,Small,West,Referral,True
+LN-0301,2026-09-30,Core,Monthly,308.65,,,2023-01-01,Distribution,Small,South,Partner,True
+LN-0308,2026-09-30,Core,Monthly,292.17,,,2023-01-01,Field services,Small,West,Self-serve,True
+LN-0312,2026-09-30,Scale,Monthly,1266.06,,,2023-01-01,Business services,Upper SMB,South,Direct,True
+LN-0317,2026-09-30,Growth,Monthly,573.26,,,2023-01-01,Field services,Small,Central,Referral,True
+LN-0338,2026-09-30,Core,Monthly,281.39,,,2023-01-01,Technology,Small,Northeast,Partner,True
+LN-0390,2026-09-30,Scale,Monthly,1116.95,,,2023-01-01,Business services,Mid-market,West,Referral,True
+LN-0400,2026-09-30,Scale,Monthly,1433.36,,,2023-01-01,Field services,Upper SMB,West,Self-serve,True
+LN-0413,2026-09-30,Core,Monthly,284.01,,,2023-02-01,Business services,Small,Central,Direct,True
+LN-0435,2026-09-30,Core,Monthly,254.84,,,2023-03-01,Technology,Small,South,Direct,True
+LN-0443,2026-09-30,Core,Monthly,273.41,,,2023-03-01,Technology,Small,Northeast,Self-serve,True
+LN-0447,2026-09-30,Scale,Monthly,1277.87,,,2023-03-01,Business services,Upper SMB,Central,Partner,True
+LN-0457,2026-09-30,Core,Monthly,251.82,,,2023-03-01,Manufacturing,Small,Northeast,Direct,True
+LN-0061,2026-09-30,Scale,Monthly,1208.91,,,2023-01-01,Technology,Mid-market,West,Self-serve,True
+LN-0084,2026-09-30,Scale,Monthly,1189.49,,,2023-01-01,Business services,Mid-market,West,Referral,True
+LN-0319,2026-09-30,Scale,Monthly,1080.25,,,2023-01-01,Manufacturing,Small,Central,Direct,True
+LN-0467,2026-09-30,Scale,Monthly,1063.68,,,2023-04-01,Distribution,Mid-market,West,Direct,True
+LN-0478,2026-09-30,Core,Monthly,260.96,,,2023-05-01,Business services,Mid-market,Central,Partner,True
+LN-0502,2026-09-30,Core,Monthly,283.57,,,2023-06-01,Distribution,Small,West,Self-serve,True
+LN-0504,2026-09-30,Scale,Monthly,986.66,,,2023-06-01,Technology,Mid-market,West,Self-serve,True
+LN-0512,2026-09-30,Growth,Monthly,636.59,,,2023-06-01,Technology,Upper SMB,West,Self-serve,True
+LN-0156,2026-09-30,Scale,Monthly,1086.95,,,2023-01-01,Distribution,Mid-market,South,Self-serve,True
+LN-0192,2026-09-30,Scale,Monthly,1228.99,,,2023-01-01,Manufacturing,Mid-market,South,Referral,True
+LN-0271,2026-09-30,Growth,Monthly,753.36,,,2023-01-01,Business services,Upper SMB,West,Self-serve,True
+LN-0326,2026-09-30,Growth,Monthly,487.12,,,2023-01-01,Technology,Small,Central,Self-serve,True
+LN-0530,2026-09-30,Scale,Monthly,1008.97,,,2023-07-01,Technology,Mid-market,West,Direct,True
+LN-0532,2026-09-30,Core,Monthly,273.35,,,2023-07-01,Field services,Small,Northeast,Self-serve,True
+LN-0420,2026-09-30,Scale,Monthly,1076.5,,,2023-02-01,Field services,Mid-market,Central,Referral,True
+LN-0537,2026-09-30,Core,Monthly,286.46,,,2023-08-01,Technology,Small,South,Self-serve,True
+LN-0548,2026-09-30,Core,Monthly,319.64,,,2023-08-01,Distribution,Mid-market,South,Direct,True
+LN-0560,2026-09-30,Core,Monthly,267.49,,,2023-08-01,Distribution,Small,West,Self-serve,True
+LN-0574,2026-09-30,Core,Monthly,280.91,,,2023-09-01,Business services,Mid-market,South,Referral,True
+LN-0051,2026-09-30,Growth,Monthly,606.5,,,2023-01-01,Technology,Small,Central,Direct,True
+LN-0085,2026-09-30,Core,Monthly,288.12,,,2023-01-01,Technology,Mid-market,South,Direct,True
+LN-0237,2026-09-30,Scale,Monthly,1222.08,,,2023-01-01,Technology,Mid-market,South,Self-serve,True
+LN-0333,2026-09-30,Scale,Monthly,1012.34,,,2023-01-01,Business services,Mid-market,West,Partner,True
+LN-0591,2026-09-30,Core,Monthly,301.68,,,2023-10-01,Business services,Small,South,Partner,True
+LN-0592,2026-09-30,Growth,Monthly,494.38,,,2023-10-01,Business services,Mid-market,Central,Referral,True
+LN-0606,2026-09-30,Core,Monthly,272.14,,,2023-10-01,Manufacturing,Small,Central,Referral,True
+LN-0539,2026-09-30,Scale,Monthly,1063.85,,,2023-08-01,Business services,Small,South,Self-serve,True
+LN-0612,2026-09-30,Core,Monthly,240.4,,,2023-11-01,Technology,Small,Northeast,Referral,True
+LN-0613,2026-09-30,Core,Monthly,237.67,,,2023-11-01,Technology,Small,South,Self-serve,True
+LN-0629,2026-09-30,Core,Monthly,298.71,,,2023-11-01,Distribution,Small,West,Direct,True
+LN-0634,2026-09-30,Growth,Monthly,580.01,,,2023-12-01,Technology,Mid-market,West,Partner,True
+LN-0651,2026-09-30,Core,Monthly,282.57,,,2023-12-01,Technology,Small,West,Referral,True
+LN-0114,2026-09-30,Growth,Monthly,574.04,,,2023-01-01,Business services,Small,Northeast,Self-serve,True
+LN-0248,2026-09-30,Scale,Monthly,969.4,,,2023-01-01,Distribution,Small,Northeast,Direct,True
+LN-0272,2026-09-30,Growth,Monthly,473.91,,,2023-01-01,Business services,Small,West,Partner,True
+LN-0668,2026-09-30,Growth,Monthly,513.17,,,2024-01-01,Field services,Small,South,Direct,True
+LN-0708,2026-09-30,Core,Monthly,263.81,,,2024-03-01,Technology,Small,Northeast,Direct,True
+LN-0717,2026-09-30,Core,Monthly,251.78,,,2024-03-01,Technology,Small,South,Direct,True
+LN-0059,2026-09-30,Core,Monthly,268.36,,,2023-01-01,Technology,Small,West,Self-serve,True
+LN-0101,2026-09-30,Core,Monthly,228.8,,,2023-01-01,Field services,Small,South,Self-serve,True
+LN-0124,2026-09-30,Core,Monthly,320.32,,,2023-01-01,Technology,Mid-market,West,Referral,True
+LN-0171,2026-09-30,Scale,Monthly,998.05,,,2023-01-01,Business services,Small,Central,Partner,True
+LN-0181,2026-09-30,Scale,Monthly,959.33,,,2023-01-01,Technology,Small,Northeast,Self-serve,True
+LN-0739,2026-09-30,Core,Monthly,248.9,,,2024-04-01,Field services,Small,West,Partner,True
+LN-0748,2026-09-30,Core,Monthly,263.72,,,2024-04-01,Business services,Small,Northeast,Self-serve,True
+LN-0751,2026-09-30,Core,Monthly,254.37,,,2024-04-01,Distribution,Small,Central,Self-serve,True
+LN-0482,2026-09-30,Scale,Monthly,1161.91,,,2023-05-01,Field services,Small,Northeast,Self-serve,True
+LN-0698,2026-09-30,Growth,Monthly,484.17,,,2024-02-01,Manufacturing,Small,Northeast,Referral,True
+LN-0762,2026-09-30,Core,Monthly,236.42,,,2024-05-01,Manufacturing,Small,West,Self-serve,True
+LN-0720,2026-09-30,Growth,Monthly,649.44,,,2024-03-01,Technology,Upper SMB,West,Self-serve,True
+LN-0803,2026-09-30,Core,Monthly,242.55,,,2024-06-01,Technology,Small,South,Self-serve,True
+LN-0182,2026-09-30,Growth,Monthly,522.21,,,2023-01-01,Business services,Small,Northeast,Direct,True
+LN-0809,2026-09-30,Core,Monthly,261.02,,,2024-07-01,Technology,Small,Northeast,Direct,True
+LN-0821,2026-09-30,Core,Monthly,258.33,,,2024-07-01,Manufacturing,Small,Central,Partner,True
+LN-0825,2026-09-30,Core,Monthly,349.94,,,2024-07-01,Business services,Mid-market,Northeast,Referral,True
+LN-0422,2026-09-30,Growth,Monthly,583.06,,,2023-02-01,Business services,Small,Northeast,Self-serve,True
+LN-0491,2026-09-30,Growth,Monthly,726.04,,,2023-05-01,Manufacturing,Upper SMB,West,Referral,True
+LN-0827,2026-09-30,Core,Monthly,238.43,,,2024-08-01,Business services,Small,West,Referral,True
+LN-0839,2026-09-30,Core,Monthly,237.48,,,2024-08-01,Technology,Small,West,Direct,True
+LN-0842,2026-09-30,Core,Monthly,328.79,,,2024-08-01,Technology,Mid-market,West,Direct,True
+LN-0852,2026-09-30,Core,Monthly,234.74,,,2024-08-01,Business services,Small,West,Partner,True
+LN-0711,2026-09-30,Scale,Monthly,905.96,,,2024-03-01,Distribution,Small,South,Self-serve,True
+LN-0865,2026-09-30,Core,Monthly,239.19,,,2024-09-01,Technology,Small,South,Partner,True
+LN-0871,2026-09-30,Growth,Monthly,453.62,,,2024-09-01,Technology,Small,Central,Referral,True
+LN-0879,2026-09-30,Core,Monthly,229.94,,,2024-09-01,Distribution,Small,Central,Referral,True
+LN-0050,2026-09-30,Growth,Monthly,541.34,,,2023-01-01,Manufacturing,Small,Central,Direct,True
+LN-0062,2026-09-30,Growth,Monthly,475.19,,,2023-01-01,Technology,Small,South,Self-serve,True
+LN-0120,2026-09-30,Scale,Monthly,1173.65,,,2023-01-01,Manufacturing,Mid-market,West,Self-serve,True
+LN-0148,2026-09-30,Growth,Monthly,589.02,,,2023-01-01,Technology,Small,South,Self-serve,True
+LN-0370,2026-09-30,Growth,Monthly,662.4,,,2023-01-01,Business services,Mid-market,Central,Self-serve,True
+LN-0521,2026-09-30,Core,Monthly,257.35,,,2023-07-01,Technology,Mid-market,Northeast,Self-serve,True
+LN-0587,2026-09-30,Growth,Monthly,472.84,,,2023-10-01,Field services,Small,Northeast,Referral,True
+LN-0894,2026-09-30,Core,Monthly,237.25,,,2024-10-01,Manufacturing,Small,South,Self-serve,True
+LN-0424,2026-09-30,Growth,Monthly,480.2,,,2023-02-01,Manufacturing,Small,Northeast,Partner,True
+LN-0915,2026-09-30,Core,Monthly,231.86,,,2024-11-01,Manufacturing,Small,South,Self-serve,True
+LN-0937,2026-09-30,Scale,Monthly,1128.29,,,2024-11-01,Distribution,Upper SMB,Northeast,Self-serve,True
+LN-0942,2026-09-30,Scale,Monthly,1411.87,,,2024-11-01,Business services,Upper SMB,Central,Self-serve,True
+LN-0950,2026-09-30,Scale,Monthly,1071.36,,,2024-12-01,Manufacturing,Upper SMB,West,Referral,True
+LN-0951,2026-09-30,Growth,Monthly,777.16,,,2024-12-01,Technology,Upper SMB,Northeast,Self-serve,True
+LN-0954,2026-09-30,Core,Monthly,293.48,,,2024-12-01,Business services,Small,West,Direct,True
+LN-0962,2026-09-30,Core,Monthly,253.64,,,2024-12-01,Technology,Small,South,Partner,True
+LN-0168,2026-09-30,Scale,Monthly,1104.64,,,2023-01-01,Business services,Small,South,Self-serve,True
+LN-0172,2026-09-30,Core,Monthly,297.33,,,2023-01-01,Business services,Small,Central,Referral,True
+LN-0202,2026-09-30,Core,Monthly,392.92,,,2023-01-01,Manufacturing,Upper SMB,South,Direct,True
+LN-0807,2026-09-30,Growth,Monthly,530.07,,,2024-07-01,Business services,Small,Central,Direct,True
+LN-0822,2026-09-30,Scale,Monthly,1110.03,,,2024-07-01,Manufacturing,Small,South,Self-serve,True
+LN-0967,2026-09-30,Scale,Monthly,1372.38,,,2025-01-01,Technology,Upper SMB,Central,Direct,True
+LN-0976,2026-09-30,Growth,Monthly,820.95,,,2025-01-01,Technology,Upper SMB,Northeast,Partner,True
+LN-0981,2026-09-30,Scale,Monthly,1160.79,,,2025-01-01,Distribution,Mid-market,South,Partner,True
+LN-0991,2026-09-30,Core,Monthly,241.34,,,2025-01-01,Manufacturing,Small,Northeast,Direct,True
+LN-0616,2026-09-30,Growth,Monthly,567.97,,,2023-11-01,Distribution,Small,South,Self-serve,True
+LN-0691,2026-09-30,Scale,Monthly,960.43,,,2024-02-01,Business services,Mid-market,West,Referral,True
+LN-0927,2026-09-30,Growth,Monthly,457.55,,,2024-11-01,Manufacturing,Small,West,Direct,True
+LN-1001,2026-09-30,Core,Monthly,278.29,,,2025-02-01,Field services,Small,Northeast,Partner,True
+LN-1003,2026-09-30,Core,Monthly,291.46,,,2025-02-01,Business services,Small,South,Referral,True
+LN-1009,2026-09-30,Core,Monthly,242.16,,,2025-02-01,Technology,Small,South,Partner,True
+LN-1010,2026-09-30,Core,Monthly,270.68,,,2025-02-01,Business services,Small,West,Direct,True
+LN-1017,2026-09-30,Scale,Monthly,1003.05,,,2025-02-01,Technology,Mid-market,Central,Self-serve,True
+LN-0861,2026-09-30,Growth,Monthly,525.49,,,2024-09-01,Technology,Small,South,Self-serve,True
+LN-0947,2026-09-30,Scale,Monthly,988.83,,,2024-12-01,Technology,Mid-market,West,Self-serve,True
+LN-1025,2026-09-30,Core,Monthly,232.04,,,2025-03-01,Technology,Small,Central,Partner,True
+LN-1035,2026-09-30,Core,Monthly,211.34,,,2025-03-01,Field services,Small,South,Referral,True
+LN-1037,2026-09-30,Core,Monthly,271.88,,,2025-03-01,Manufacturing,Small,Northeast,Self-serve,True
+LN-1044,2026-09-30,Growth,Monthly,769.39,,,2025-03-01,Field services,Upper SMB,South,Direct,True
+LN-0035,2026-09-30,Growth,Monthly,631.68,,,2023-01-01,Business services,Mid-market,Northeast,Self-serve,True
+LN-0169,2026-09-30,Core,Monthly,258.86,,,2023-01-01,Manufacturing,Mid-market,Central,Self-serve,True
+LN-0269,2026-09-30,Core,Monthly,290.21,,,2023-01-01,Business services,Mid-market,Central,Direct,True
+LN-0273,2026-09-30,Scale,Monthly,887.01,,,2023-01-01,Technology,Small,South,Self-serve,True
+LN-0368,2026-09-30,Growth,Monthly,530.36,,,2023-01-01,Manufacturing,Mid-market,Central,Direct,True
+LN-0529,2026-09-30,Growth,Monthly,572.2,,,2023-07-01,Manufacturing,Small,Northeast,Self-serve,True
+LN-0588,2026-09-30,Scale,Monthly,1050.56,,,2023-10-01,Business services,Mid-market,South,Direct,True
+LN-0736,2026-09-30,Scale,Monthly,965.05,,,2024-04-01,Field services,Mid-market,Central,Referral,True
+LN-0908,2026-09-30,Growth,Monthly,692.37,,,2024-10-01,Manufacturing,Mid-market,West,Direct,True
+LN-1064,2026-09-30,Growth,Monthly,576.3,,,2025-04-01,Business services,Mid-market,Central,Partner,True
+LN-1070,2026-09-30,Core,Monthly,273.23,,,2025-04-01,Manufacturing,Small,West,Referral,True
+LN-1073,2026-09-30,Growth,Monthly,496.45,,,2025-04-01,Field services,Mid-market,Central,Direct,True
+LN-1077,2026-09-30,Growth,Monthly,549.23,,,2025-04-01,Business services,Mid-market,West,Direct,True
+LN-0688,2026-09-30,Core,Monthly,273.76,,,2024-02-01,Distribution,Small,Northeast,Referral,True
+LN-0692,2026-09-30,Scale,Monthly,1214.17,,,2024-02-01,Field services,Mid-market,South,Self-serve,True
+LN-0694,2026-09-30,Scale,Monthly,1127.86,,,2024-02-01,Business services,Mid-market,Northeast,Direct,True
+LN-0846,2026-09-30,Scale,Monthly,1058.64,,,2024-08-01,Technology,Mid-market,South,Self-serve,True
+LN-1087,2026-09-30,Core,Monthly,237.0,,,2025-05-01,Business services,Small,Central,Partner,True
+LN-1098,2026-09-30,Scale,Monthly,1282.97,,,2025-05-01,Manufacturing,Mid-market,Northeast,Direct,True
+LN-1108,2026-09-30,Scale,Monthly,1088.4,,,2025-05-01,Field services,Mid-market,South,Self-serve,True
+LN-1109,2026-09-30,Core,Monthly,228.28,,,2025-05-01,Business services,Small,West,Referral,True
+LN-0581,2026-09-30,Growth,Monthly,571.48,,,2023-09-01,Business services,Small,Central,Direct,True
+LN-0721,2026-09-30,Scale,Monthly,1016.71,,,2024-03-01,Field services,Mid-market,West,Referral,True
+LN-0779,2026-09-30,Growth,Monthly,517.24,,,2024-06-01,Business services,Small,Northeast,Referral,True
+LN-0945,2026-09-30,Scale,Monthly,924.25,,,2024-12-01,Manufacturing,Small,Northeast,Direct,True
+LN-1042,2026-09-30,Growth,Monthly,622.31,,,2025-03-01,Distribution,Small,South,Partner,True
+LN-1126,2026-09-30,Growth,Monthly,530.57,,,2025-06-01,Manufacturing,Mid-market,South,Partner,True
+LN-1145,2026-09-30,Core,Monthly,249.01,,,2025-06-01,Distribution,Small,Central,Self-serve,True
+LN-1148,2026-09-30,Core,Monthly,262.79,,,2025-06-01,Distribution,Small,South,Self-serve,True
+LN-1150,2026-09-30,Core,Monthly,282.12,,,2025-06-01,Business services,Small,Northeast,Referral,True
+LN-1151,2026-09-30,Scale,Monthly,1257.85,,,2025-06-01,Manufacturing,Mid-market,West,Direct,True
+LN-1155,2026-09-30,Core,Monthly,231.26,,,2025-06-01,Manufacturing,Small,South,Self-serve,True
+LN-1156,2026-09-30,Core,Monthly,287.8,,,2025-06-01,Manufacturing,Small,West,Partner,True
+LN-0116,2026-09-30,Scale,Monthly,1074.55,,,2023-01-01,Technology,Small,Central,Partner,True
+LN-0131,2026-09-30,Core,Monthly,278.45,,,2023-01-01,Field services,Mid-market,South,Partner,True
+LN-0142,2026-09-30,Core,Monthly,332.01,,,2023-01-01,Distribution,Mid-market,Northeast,Referral,True
+LN-0223,2026-09-30,Scale,Monthly,1104.04,,,2023-01-01,Distribution,Small,West,Referral,True
+LN-0256,2026-09-30,Growth,Monthly,554.31,,,2023-01-01,Distribution,Mid-market,South,Self-serve,True
+LN-0372,2026-09-30,Scale,Monthly,1023.89,,,2023-01-01,Business services,Small,West,Self-serve,True
+LN-0397,2026-09-30,Scale,Monthly,1001.61,,,2023-01-01,Business services,Small,South,Self-serve,True
+LN-0408,2026-09-30,Core,Monthly,231.93,,,2023-01-01,Manufacturing,Small,West,Partner,True
+LN-0586,2026-09-30,Scale,Monthly,957.31,,,2023-10-01,Business services,Small,Central,Self-serve,True
+LN-0607,2026-09-30,Growth,Monthly,592.97,,,2023-10-01,Technology,Small,Northeast,Referral,True
+LN-0989,2026-09-30,Growth,Monthly,613.17,,,2025-01-01,Business services,Small,Central,Referral,True
+LN-1058,2026-09-30,Scale,Monthly,1012.02,,,2025-04-01,Technology,Mid-market,West,Self-serve,True
+LN-1164,2026-09-30,Scale,Monthly,1190.37,,,2025-07-01,Business services,Mid-market,South,Referral,True
+LN-1168,2026-09-30,Growth,Monthly,615.73,,,2025-07-01,Manufacturing,Mid-market,Northeast,Direct,True
+LN-1170,2026-09-30,Scale,Monthly,1203.66,,,2025-07-01,Field services,Upper SMB,West,Self-serve,True
+LN-1173,2026-09-30,Scale,Monthly,1249.82,,,2025-07-01,Field services,Upper SMB,Northeast,Referral,True
+LN-1178,2026-09-30,Core,Monthly,288.17,,,2025-07-01,Technology,Small,South,Direct,True
+LN-1179,2026-09-30,Core,Monthly,272.77,,,2025-07-01,Field services,Small,South,Self-serve,True
+LN-1187,2026-09-30,Scale,Monthly,951.04,,,2025-07-01,Distribution,Mid-market,Central,Self-serve,True
+LN-1188,2026-09-30,Growth,Monthly,510.88,,,2025-07-01,Technology,Small,West,Partner,True
+LN-1189,2026-09-30,Core,Monthly,233.76,,,2025-07-01,Manufacturing,Small,South,Direct,True
+LN-1190,2026-09-30,Core,Monthly,242.0,,,2025-07-01,Manufacturing,Small,South,Self-serve,True
+LN-1194,2026-09-30,Core,Monthly,239.64,,,2025-07-01,Technology,Small,South,Self-serve,True
+LN-1195,2026-09-30,Core,Monthly,290.01,,,2025-07-01,Field services,Small,West,Direct,True
+LN-1201,2026-09-30,Growth,Monthly,640.33,,,2025-07-01,Field services,Mid-market,Central,Referral,True
+LN-0417,2026-09-30,Scale,Monthly,1169.78,,,2023-02-01,Manufacturing,Small,Central,Partner,True
+LN-0495,2026-09-30,Scale,Monthly,1133.37,,,2023-05-01,Technology,Mid-market,West,Partner,True
+LN-0551,2026-09-30,Growth,Monthly,515.97,,,2023-08-01,Manufacturing,Small,Northeast,Referral,True
+LN-0856,2026-09-30,Growth,Monthly,613.08,,,2024-08-01,Business services,Mid-market,South,Referral,True
+LN-1005,2026-09-30,Core,Monthly,292.79,,,2025-02-01,Business services,Small,South,Referral,True
+LN-1007,2026-09-30,Scale,Monthly,947.12,,,2025-02-01,Manufacturing,Small,Northeast,Self-serve,True
+LN-1019,2026-09-30,Growth,Monthly,474.38,,,2025-02-01,Field services,Small,Central,Self-serve,True
+LN-1203,2026-09-30,Core,Monthly,314.72,,,2025-08-01,Technology,Mid-market,Central,Direct,True
+LN-1204,2026-09-30,Core,Monthly,231.22,,,2025-08-01,Manufacturing,Small,West,Referral,True
+LN-1222,2026-09-30,Growth,Monthly,605.65,,,2025-08-01,Field services,Mid-market,Central,Direct,True
+LN-1223,2026-09-30,Core,Monthly,265.83,,,2025-08-01,Field services,Small,West,Self-serve,True
+LN-1227,2026-09-30,Core,Monthly,285.17,,,2025-08-01,Manufacturing,Small,West,Partner,True
+LN-1234,2026-09-30,Core,Monthly,276.09,,,2025-08-01,Distribution,Small,Northeast,Direct,True
+LN-1235,2026-09-30,Core,Monthly,219.57,,,2025-08-01,Business services,Small,Central,Direct,True
+LN-0640,2026-09-30,Growth,Monthly,473.89,,,2023-12-01,Business services,Small,West,Partner,True
+LN-0946,2026-09-30,Core,Monthly,290.54,,,2024-12-01,Manufacturing,Mid-market,South,Partner,True
+LN-1034,2026-09-30,Growth,Monthly,470.55,,,2025-03-01,Business services,Small,Northeast,Referral,True
+LN-1120,2026-09-30,Growth,Monthly,516.94,,,2025-06-01,Business services,Small,Northeast,Partner,True
+LN-1239,2026-09-30,Core,Monthly,225.26,,,2025-09-01,Technology,Small,Central,Direct,True
+LN-1242,2026-09-30,Growth,Monthly,634.28,,,2025-09-01,Manufacturing,Mid-market,West,Direct,True
+LN-1254,2026-09-30,Core,Monthly,249.63,,,2025-09-01,Technology,Small,West,Partner,True
+LN-1256,2026-09-30,Core,Monthly,232.18,,,2025-09-01,Field services,Small,South,Direct,True
+LN-1262,2026-09-30,Core,Monthly,271.19,,,2025-09-01,Field services,Small,South,Self-serve,True
+LN-1264,2026-09-30,Core,Monthly,254.7,,,2025-09-01,Field services,Small,Northeast,Direct,True
+LN-0043,2026-09-30,Scale,Monthly,1285.47,,,2023-01-01,Technology,Upper SMB,West,Direct,True
+LN-0070,2026-09-30,Scale,Monthly,968.15,,,2023-01-01,Distribution,Small,South,Direct,True
+LN-0091,2026-09-30,Scale,Monthly,986.62,,,2023-01-01,Technology,Mid-market,Northeast,Self-serve,True
+LN-0150,2026-09-30,Core,Monthly,355.58,,,2023-01-01,Business services,Mid-market,West,Direct,True
+LN-0324,2026-09-30,Core,Monthly,246.07,,,2023-01-01,Manufacturing,Small,West,Direct,True
+LN-0374,2026-09-30,Scale,Monthly,1074.94,,,2023-01-01,Business services,Small,Central,Partner,True
+LN-0528,2026-09-30,Growth,Monthly,557.24,,,2023-07-01,Technology,Small,West,Self-serve,True
+LN-0583,2026-09-30,Growth,Annual,544.19,1.0,2026-10-01,2023-10-01,Business services,Mid-market,Northeast,Self-serve,True
+LN-0589,2026-09-30,Scale,Annual,1240.29,1.0,2026-10-01,2023-10-01,Business services,Upper SMB,South,Direct,True
+LN-0596,2026-09-30,Growth,Annual,608.72,1.0,2026-10-01,2023-10-01,Field services,Upper SMB,Northeast,Direct,True
+LN-0599,2026-09-30,Core,Annual,263.45,1.0,2026-10-01,2023-10-01,Business services,Small,Central,Self-serve,True
+LN-0604,2026-09-30,Growth,Annual,426.34,1.0,2026-10-01,2023-10-01,Manufacturing,Small,Central,Self-serve,True
+LN-0662,2026-09-30,Scale,Monthly,1280.03,,,2024-01-01,Technology,Mid-market,South,Direct,True
+LN-0734,2026-09-30,Growth,Monthly,516.99,,,2024-04-01,Manufacturing,Small,South,Referral,True
+LN-0738,2026-09-30,Scale,Monthly,1213.81,,,2024-04-01,Manufacturing,Small,Northeast,Partner,True
+LN-0885,2026-09-30,Growth,Annual,527.77,1.0,2026-10-01,2024-10-01,Business services,Small,South,Partner,True
+LN-0887,2026-09-30,Core,Monthly,266.27,,,2024-10-01,Distribution,Small,Northeast,Direct,True
+LN-0888,2026-09-30,Core,Annual,257.07,1.0,2026-10-01,2024-10-01,Manufacturing,Small,South,Partner,True
+LN-0889,2026-09-30,Core,Annual,238.36,1.0,2026-10-01,2024-10-01,Business services,Small,Northeast,Referral,True
+LN-0890,2026-09-30,Scale,Annual,898.02,1.0,2026-10-01,2024-10-01,Business services,Mid-market,South,Self-serve,True
+LN-0891,2026-09-30,Scale,Annual,1230.26,1.0,2026-10-01,2024-10-01,Technology,Upper SMB,Central,Self-serve,True
+LN-0892,2026-09-30,Scale,Annual,1156.97,1.0,2026-10-01,2024-10-01,Manufacturing,Upper SMB,Northeast,Self-serve,True
+LN-0895,2026-09-30,Growth,Annual,582.51,1.0,2026-10-01,2024-10-01,Manufacturing,Upper SMB,South,Self-serve,True
+LN-0896,2026-09-30,Core,Annual,254.4,1.0,2026-10-01,2024-10-01,Distribution,Small,Central,Direct,True
+LN-0898,2026-09-30,Core,Annual,256.02,1.0,2026-10-01,2024-10-01,Business services,Mid-market,South,Partner,True
+LN-0899,2026-09-30,Core,Annual,270.89,1.0,2026-10-01,2024-10-01,Business services,Small,South,Direct,True
+LN-0901,2026-09-30,Growth,Annual,465.31,1.0,2026-10-01,2024-10-01,Distribution,Mid-market,South,Direct,True
+LN-0902,2026-09-30,Core,Annual,306.28,1.0,2026-10-01,2024-10-01,Technology,Upper SMB,West,Partner,True
+LN-0904,2026-09-30,Scale,Annual,1269.7,1.0,2026-10-01,2024-10-01,Manufacturing,Upper SMB,Central,Referral,True
+LN-0905,2026-09-30,Growth,Annual,559.65,1.0,2026-10-01,2024-10-01,Technology,Mid-market,South,Self-serve,True
+LN-0909,2026-09-30,Growth,Annual,495.55,1.0,2026-10-01,2024-10-01,Business services,Mid-market,West,Referral,True
+LN-0912,2026-09-30,Core,Annual,267.67,1.0,2026-10-01,2024-10-01,Business services,Mid-market,South,Partner,True
+LN-0969,2026-09-30,Scale,Monthly,896.32,,,2025-01-01,Business services,Small,South,Self-serve,True
+LN-0977,2026-09-30,Growth,Monthly,636.03,,,2025-01-01,Business services,Mid-market,Central,Direct,True
+LN-0995,2026-09-30,Growth,Monthly,506.98,,,2025-01-01,Technology,Small,Central,Direct,True
+LN-1061,2026-09-30,Growth,Monthly,598.23,,,2025-04-01,Technology,Small,West,Self-serve,True
+LN-1265,2026-09-30,Growth,Monthly,666.49,,,2025-10-01,Manufacturing,Mid-market,Northeast,Self-serve,True
+LN-1266,2026-09-30,Scale,Annual,1181.18,1.0,2026-10-01,2025-10-01,Technology,Upper SMB,South,Partner,True
+LN-1268,2026-09-30,Growth,Annual,566.9,1.0,2026-10-01,2025-10-01,Manufacturing,Upper SMB,Central,Partner,True
+LN-1269,2026-09-30,Growth,Annual,510.18,1.0,2026-10-01,2025-10-01,Technology,Mid-market,Central,Direct,True
+LN-1273,2026-09-30,Scale,Annual,1249.77,1.0,2026-10-01,2025-10-01,Distribution,Upper SMB,Central,Self-serve,True
+LN-1274,2026-09-30,Growth,Annual,537.7,1.0,2026-10-01,2025-10-01,Business services,Small,West,Self-serve,True
+LN-1275,2026-09-30,Growth,Annual,515.33,1.0,2026-10-01,2025-10-01,Business services,Mid-market,Northeast,Direct,True
+LN-1276,2026-09-30,Growth,Annual,495.47,1.0,2026-10-01,2025-10-01,Technology,Mid-market,West,Referral,True
+LN-1277,2026-09-30,Growth,Monthly,579.99,,,2025-10-01,Business services,Mid-market,South,Self-serve,True
+LN-1278,2026-09-30,Growth,Annual,558.67,1.0,2026-10-01,2025-10-01,Field services,Mid-market,West,Self-serve,True
+LN-1279,2026-09-30,Core,Monthly,266.72,,,2025-10-01,Technology,Small,Central,Partner,True
+LN-1282,2026-09-30,Growth,Monthly,568.04,,,2025-10-01,Field services,Mid-market,West,Direct,True
+LN-1283,2026-09-30,Core,Monthly,313.26,,,2025-10-01,Field services,Small,Northeast,Direct,True
+LN-1284,2026-09-30,Core,Monthly,255.43,,,2025-10-01,Manufacturing,Small,Central,Referral,True
+LN-1285,2026-09-30,Core,Annual,281.79,1.0,2026-10-01,2025-10-01,Field services,Mid-market,Northeast,Self-serve,True
+LN-1287,2026-09-30,Core,Annual,272.94,1.0,2026-10-01,2025-10-01,Business services,Mid-market,Northeast,Direct,True
+LN-1288,2026-09-30,Core,Annual,220.07,1.0,2026-10-01,2025-10-01,Business services,Small,West,Direct,True
+LN-1289,2026-09-30,Scale,Annual,1155.49,1.0,2026-10-01,2025-10-01,Manufacturing,Upper SMB,West,Direct,True
+LN-1290,2026-09-30,Growth,Monthly,530.16,,,2025-10-01,Technology,Mid-market,Central,Partner,True
+LN-1292,2026-09-30,Growth,Annual,496.32,1.0,2026-10-01,2025-10-01,Field services,Mid-market,Northeast,Referral,True
+LN-1293,2026-09-30,Growth,Annual,487.56,1.0,2026-10-01,2025-10-01,Distribution,Mid-market,Central,Partner,True
+LN-1295,2026-09-30,Core,Monthly,284.86,,,2025-10-01,Technology,Small,West,Partner,True
+LN-0608,2026-09-30,Core,Annual,194.13,32.0,2026-11-01,2023-11-01,Technology,Small,South,Direct,True
+LN-0610,2026-09-30,Core,Monthly,288.27,,,2023-11-01,Technology,Mid-market,Northeast,Self-serve,True
+LN-0611,2026-09-30,Core,Annual,212.27,32.0,2026-11-01,2023-11-01,Technology,Small,West,Self-serve,True
+LN-0614,2026-09-30,Scale,Annual,1160.58,32.0,2026-11-01,2023-11-01,Technology,Upper SMB,Central,Direct,True
+LN-0615,2026-09-30,Growth,Annual,553.81,32.0,2026-11-01,2023-11-01,Business services,Mid-market,Central,Self-serve,True
+LN-0617,2026-09-30,Scale,Annual,1068.83,32.0,2026-11-01,2023-11-01,Manufacturing,Upper SMB,West,Direct,True
+LN-0621,2026-09-30,Scale,Annual,972.99,32.0,2026-11-01,2023-11-01,Business services,Upper SMB,Northeast,Direct,True
+LN-0622,2026-09-30,Growth,Annual,444.98,32.0,2026-11-01,2023-11-01,Manufacturing,Small,Northeast,Referral,True
+LN-0623,2026-09-30,Growth,Annual,585.38,32.0,2026-11-01,2023-11-01,Field services,Mid-market,West,Direct,True
+LN-0624,2026-09-30,Scale,Annual,990.78,32.0,2026-11-01,2023-11-01,Technology,Mid-market,Central,Direct,True
+LN-0628,2026-09-30,Scale,Annual,1109.25,32.0,2026-11-01,2023-11-01,Distribution,Mid-market,West,Self-serve,True
+LN-0631,2026-09-30,Core,Monthly,304.02,,,2023-11-01,Field services,Mid-market,Central,Direct,True
+LN-0763,2026-09-30,Scale,Monthly,1106.49,,,2024-05-01,Technology,Small,Northeast,Referral,True
+LN-0765,2026-09-30,Growth,Monthly,581.51,,,2024-05-01,Business services,Mid-market,Central,Partner,True
+LN-0826,2026-09-30,Growth,Monthly,492.48,,,2024-08-01,Business services,Small,South,Self-serve,True
+LN-0914,2026-09-30,Scale,Annual,1048.08,32.0,2026-11-01,2024-11-01,Manufacturing,Mid-market,West,Direct,True
+LN-0917,2026-09-30,Growth,Annual,521.88,32.0,2026-11-01,2024-11-01,Distribution,Small,Northeast,Direct,True
+LN-0919,2026-09-30,Growth,Annual,510.35,32.0,2026-11-01,2024-11-01,Business services,Mid-market,West,Self-serve,True
+LN-0920,2026-09-30,Growth,Annual,570.17,32.0,2026-11-01,2024-11-01,Distribution,Mid-market,Northeast,Self-serve,True
+LN-0921,2026-09-30,Core,Annual,317.72,32.0,2026-11-01,2024-11-01,Distribution,Upper SMB,West,Direct,True
+LN-0924,2026-09-30,Core,Annual,206.17,32.0,2026-11-01,2024-11-01,Distribution,Small,Central,Self-serve,True
+LN-0925,2026-09-30,Scale,Annual,989.02,32.0,2026-11-01,2024-11-01,Manufacturing,Upper SMB,Central,Partner,True
+LN-0929,2026-09-30,Scale,Annual,933.81,32.0,2026-11-01,2024-11-01,Distribution,Mid-market,Northeast,Partner,True
+LN-0932,2026-09-30,Core,Annual,210.05,32.0,2026-11-01,2024-11-01,Business services,Small,West,Direct,True
+LN-0934,2026-09-30,Scale,Annual,972.32,32.0,2026-11-01,2024-11-01,Field services,Upper SMB,Central,Self-serve,True
+LN-0935,2026-09-30,Core,Annual,246.26,32.0,2026-11-01,2024-11-01,Business services,Mid-market,Central,Self-serve,True
+LN-0936,2026-09-30,Core,Annual,249.32,32.0,2026-11-01,2024-11-01,Business services,Small,Northeast,Self-serve,True
+LN-0939,2026-09-30,Core,Annual,217.81,32.0,2026-11-01,2024-11-01,Field services,Small,Northeast,Self-serve,True
+LN-0940,2026-09-30,Core,Annual,311.68,32.0,2026-11-01,2024-11-01,Manufacturing,Mid-market,Northeast,Partner,True
+LN-0941,2026-09-30,Core,Annual,299.18,32.0,2026-11-01,2024-11-01,Distribution,Mid-market,West,Referral,True
+LN-1002,2026-09-30,Growth,Monthly,590.73,,,2025-02-01,Distribution,Small,Central,Direct,True
+LN-1112,2026-09-30,Growth,Monthly,593.7,,,2025-05-01,Business services,Small,South,Direct,True
+LN-1217,2026-09-30,Scale,Monthly,1134.15,,,2025-08-01,Manufacturing,Mid-market,Northeast,Direct,True
+LN-1229,2026-09-30,Scale,Monthly,977.9,,,2025-08-01,Manufacturing,Small,Northeast,Direct,True
+LN-1297,2026-09-30,Growth,Annual,476.95,32.0,2026-11-01,2025-11-01,Manufacturing,Mid-market,Central,Partner,True
+LN-1298,2026-09-30,Scale,Annual,1054.67,32.0,2026-11-01,2025-11-01,Field services,Upper SMB,Northeast,Self-serve,True
+LN-1299,2026-09-30,Core,Annual,200.41,32.0,2026-11-01,2025-11-01,Field services,Small,West,Direct,True
+LN-1300,2026-09-30,Growth,Annual,510.21,32.0,2026-11-01,2025-11-01,Manufacturing,Mid-market,West,Partner,True
+LN-1301,2026-09-30,Core,Annual,223.05,32.0,2026-11-01,2025-11-01,Business services,Small,West,Referral,True
+LN-1302,2026-09-30,Core,Annual,276.78,32.0,2026-11-01,2025-11-01,Manufacturing,Small,Northeast,Partner,True
+LN-1305,2026-09-30,Scale,Annual,1254.12,32.0,2026-11-01,2025-11-01,Business services,Upper SMB,Central,Referral,True
+LN-1306,2026-09-30,Scale,Annual,1105.97,32.0,2026-11-01,2025-11-01,Technology,Mid-market,Northeast,Direct,True
+LN-1308,2026-09-30,Core,Monthly,292.56,,,2025-11-01,Business services,Small,South,Partner,True
+LN-1309,2026-09-30,Scale,Monthly,1193.8,,,2025-11-01,Manufacturing,Mid-market,South,Self-serve,True
+LN-1310,2026-09-30,Core,Monthly,280.73,,,2025-11-01,Business services,Small,South,Partner,True
+LN-1314,2026-09-30,Core,Monthly,288.59,,,2025-11-01,Technology,Mid-market,Northeast,Direct,True
+LN-1315,2026-09-30,Growth,Annual,471.26,32.0,2026-11-01,2025-11-01,Distribution,Mid-market,West,Partner,True
+LN-1316,2026-09-30,Scale,Annual,963.45,32.0,2026-11-01,2025-11-01,Distribution,Mid-market,Northeast,Partner,True
+LN-1317,2026-09-30,Core,Annual,246.57,32.0,2026-11-01,2025-11-01,Technology,Mid-market,West,Direct,True
+LN-1318,2026-09-30,Core,Monthly,274.24,,,2025-11-01,Manufacturing,Small,West,Partner,True
+LN-1320,2026-09-30,Core,Monthly,248.41,,,2025-11-01,Field services,Small,Central,Self-serve,True
+LN-1321,2026-09-30,Core,Annual,234.73,32.0,2026-11-01,2025-11-01,Manufacturing,Small,South,Partner,True
+LN-1322,2026-09-30,Core,Annual,256.53,32.0,2026-11-01,2025-11-01,Distribution,Mid-market,South,Referral,True
+LN-1323,2026-09-30,Core,Monthly,308.32,,,2025-11-01,Distribution,Small,Central,Referral,True
+LN-1325,2026-09-30,Core,Annual,270.27,32.0,2026-11-01,2025-11-01,Distribution,Small,West,Referral,True
+LN-1326,2026-09-30,Core,Monthly,264.34,,,2025-11-01,Business services,Small,South,Self-serve,True
+LN-1327,2026-09-30,Scale,Annual,1224.88,32.0,2026-11-01,2025-11-01,Manufacturing,Upper SMB,South,Direct,True
+LN-0635,2026-09-30,Growth,Monthly,585.61,,,2023-12-01,Distribution,Mid-market,Central,Referral,True
+LN-0637,2026-09-30,Growth,Annual,517.2,62.0,2026-12-01,2023-12-01,Business services,Mid-market,West,Direct,True
+LN-0642,2026-09-30,Scale,Monthly,1153.41,,,2023-12-01,Technology,Small,Northeast,Partner,True
+LN-0643,2026-09-30,Core,Annual,270.72,62.0,2026-12-01,2023-12-01,Manufacturing,Mid-market,South,Direct,True
+LN-0645,2026-09-30,Core,Annual,249.35,62.0,2026-12-01,2023-12-01,Technology,Small,South,Direct,True
+LN-0652,2026-09-30,Scale,Annual,885.35,62.0,2026-12-01,2023-12-01,Distribution,Mid-market,West,Partner,True
+LN-0654,2026-09-30,Scale,Annual,881.0,62.0,2026-12-01,2023-12-01,Business services,Mid-market,West,Partner,True
+LN-0659,2026-09-30,Growth,Annual,427.8,62.0,2026-12-01,2023-12-01,Field services,Small,Central,Partner,True
+LN-0660,2026-09-30,Scale,Annual,1125.24,62.0,2026-12-01,2023-12-01,Technology,Mid-market,Central,Referral,True
+LN-0707,2026-09-30,Scale,Monthly,1074.82,,,2024-03-01,Technology,Small,South,Referral,True
+LN-0728,2026-09-30,Growth,Monthly,522.31,,,2024-03-01,Distribution,Small,South,Self-serve,True
+LN-0731,2026-09-30,Scale,Monthly,1068.61,,,2024-03-01,Business services,Mid-market,Central,Self-serve,True
+LN-0801,2026-09-30,Growth,Monthly,612.17,,,2024-06-01,Field services,Small,Northeast,Direct,True
+LN-0949,2026-09-30,Core,Annual,211.79,62.0,2026-12-01,2024-12-01,Manufacturing,Small,Central,Partner,True
+LN-0958,2026-09-30,Growth,Annual,619.76,62.0,2026-12-01,2024-12-01,Business services,Mid-market,Northeast,Direct,True
+LN-0959,2026-09-30,Growth,Annual,509.39,62.0,2026-12-01,2024-12-01,Technology,Mid-market,Central,Direct,True
+LN-0960,2026-09-30,Core,Annual,277.38,62.0,2026-12-01,2024-12-01,Business services,Mid-market,West,Referral,True
+LN-0963,2026-09-30,Core,Annual,221.49,62.0,2026-12-01,2024-12-01,Technology,Small,West,Self-serve,True
+LN-0964,2026-09-30,Growth,Annual,567.24,62.0,2026-12-01,2024-12-01,Field services,Mid-market,South,Self-serve,True
+LN-1023,2026-09-30,Scale,Monthly,1355.58,,,2025-03-01,Business services,Upper SMB,Northeast,Direct,True
+LN-1251,2026-09-30,Scale,Monthly,1074.14,,,2025-09-01,Field services,Mid-market,Central,Partner,True
+LN-1330,2026-09-30,Growth,Annual,584.28,62.0,2026-12-01,2025-12-01,Distribution,Mid-market,West,Self-serve,True
+LN-1331,2026-09-30,Core,Monthly,257.63,,,2025-12-01,Manufacturing,Small,South,Direct,True
+LN-1332,2026-09-30,Core,Monthly,281.76,,,2025-12-01,Technology,Small,West,Referral,True
+LN-1333,2026-09-30,Growth,Annual,491.27,62.0,2026-12-01,2025-12-01,Business services,Small,Central,Self-serve,True
+LN-1334,2026-09-30,Core,Annual,261.58,62.0,2026-12-01,2025-12-01,Manufacturing,Mid-market,West,Direct,True
+LN-1336,2026-09-30,Core,Monthly,258.6,,,2025-12-01,Business services,Small,Central,Partner,True
+LN-1340,2026-09-30,Core,Monthly,267.44,,,2025-12-01,Distribution,Small,Northeast,Referral,True
+LN-1341,2026-09-30,Core,Annual,265.96,62.0,2026-12-01,2025-12-01,Business services,Mid-market,Northeast,Partner,True
+LN-1342,2026-09-30,Core,Monthly,341.62,,,2025-12-01,Manufacturing,Mid-market,Northeast,Self-serve,True
+LN-1343,2026-09-30,Core,Monthly,261.54,,,2025-12-01,Field services,Mid-market,South,Referral,True
+LN-1344,2026-09-30,Scale,Monthly,1319.32,,,2025-12-01,Business services,Upper SMB,Central,Self-serve,True
+LN-1345,2026-09-30,Core,Annual,222.91,62.0,2026-12-01,2025-12-01,Business services,Small,Northeast,Self-serve,True
+LN-1346,2026-09-30,Core,Annual,229.1,62.0,2026-12-01,2025-12-01,Technology,Small,Northeast,Self-serve,True
+LN-1347,2026-09-30,Growth,Annual,492.3,62.0,2026-12-01,2025-12-01,Manufacturing,Mid-market,Northeast,Referral,True
+LN-1348,2026-09-30,Scale,Annual,1305.61,62.0,2026-12-01,2025-12-01,Manufacturing,Upper SMB,Northeast,Direct,True
+LN-1349,2026-09-30,Core,Annual,216.86,62.0,2026-12-01,2025-12-01,Technology,Small,South,Direct,True
+LN-1350,2026-09-30,Scale,Annual,1249.14,62.0,2026-12-01,2025-12-01,Distribution,Upper SMB,South,Self-serve,True
+LN-1352,2026-09-30,Scale,Annual,1102.4,62.0,2026-12-01,2025-12-01,Distribution,Upper SMB,South,Referral,True
+LN-1353,2026-09-30,Scale,Annual,1216.95,62.0,2026-12-01,2025-12-01,Field services,Upper SMB,Central,Self-serve,True
+LN-1354,2026-09-30,Core,Monthly,215.58,,,2025-12-01,Business services,Small,West,Partner,True
+LN-1355,2026-09-30,Scale,Monthly,1213.06,,,2025-12-01,Manufacturing,Upper SMB,West,Referral,True
+LN-1356,2026-09-30,Growth,Monthly,655.82,,,2025-12-01,Business services,Mid-market,Central,Self-serve,True
+LN-1358,2026-09-30,Growth,Annual,535.18,62.0,2026-12-01,2025-12-01,Technology,Mid-market,Central,Self-serve,True
+LN-1359,2026-09-30,Core,Annual,234.13,62.0,2026-12-01,2025-12-01,Business services,Small,Northeast,Self-serve,True
+LN-1360,2026-09-30,Core,Monthly,283.48,,,2025-12-01,Distribution,Mid-market,West,Self-serve,True
+LN-1361,2026-09-30,Core,Monthly,297.47,,,2025-12-01,Technology,Small,South,Direct,True
+LN-0003,2026-09-30,Core,Annual,255.25,93.0,2027-01-01,2023-01-01,Business services,Mid-market,West,Referral,False
+LN-0006,2026-09-30,Scale,Annual,1292.54,93.0,2027-01-01,2023-01-01,Distribution,Upper SMB,West,Partner,False
+LN-0011,2026-09-30,Growth,Annual,590.0,93.0,2027-01-01,2023-01-01,Business services,Mid-market,Central,Direct,False
+LN-0013,2026-09-30,Core,Annual,260.48,93.0,2027-01-01,2023-01-01,Technology,Small,South,Partner,False
+LN-0015,2026-09-30,Core,Annual,208.01,93.0,2027-01-01,2023-01-01,Technology,Small,South,Self-serve,False
+LN-0019,2026-09-30,Core,Annual,234.67,93.0,2027-01-01,2023-01-01,Manufacturing,Small,South,Self-serve,False
+LN-0020,2026-09-30,Core,Annual,212.83,93.0,2027-01-01,2023-01-01,Manufacturing,Small,Northeast,Direct,False
+LN-0021,2026-09-30,Core,Annual,255.27,93.0,2027-01-01,2023-01-01,Technology,Small,South,Direct,False
+LN-0022,2026-09-30,Growth,Annual,543.52,93.0,2027-01-01,2023-01-01,Business services,Upper SMB,South,Direct,False
+LN-0026,2026-09-30,Growth,Annual,520.69,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Direct,False
+LN-0033,2026-09-30,Core,Annual,249.37,93.0,2027-01-01,2023-01-01,Business services,Small,West,Self-serve,False
+LN-0034,2026-09-30,Scale,Annual,898.16,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Northeast,Self-serve,False
+LN-0039,2026-09-30,Scale,Annual,809.59,93.0,2027-01-01,2023-01-01,Technology,Small,West,Partner,False
+LN-0040,2026-09-30,Core,Annual,260.42,93.0,2027-01-01,2023-01-01,Manufacturing,Small,South,Referral,False
+LN-0042,2026-09-30,Growth,Annual,534.31,93.0,2027-01-01,2023-01-01,Technology,Small,West,Referral,False
+LN-0044,2026-09-30,Scale,Annual,1122.88,93.0,2027-01-01,2023-01-01,Distribution,Upper SMB,Central,Direct,False
+LN-0049,2026-09-30,Scale,Annual,975.23,93.0,2027-01-01,2023-01-01,Distribution,Upper SMB,Central,Self-serve,False
+LN-0053,2026-09-30,Core,Annual,268.45,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,West,Direct,False
+LN-0054,2026-09-30,Scale,Annual,1267.25,93.0,2027-01-01,2023-01-01,Business services,Upper SMB,West,Self-serve,False
+LN-0056,2026-09-30,Growth,Annual,500.32,93.0,2027-01-01,2023-01-01,Business services,Mid-market,Central,Referral,False
+LN-0057,2026-09-30,Growth,Annual,536.88,93.0,2027-01-01,2023-01-01,Technology,Mid-market,Central,Self-serve,False
+LN-0058,2026-09-30,Core,Annual,395.62,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,Northeast,Self-serve,False
+LN-0060,2026-09-30,Core,Annual,234.33,93.0,2027-01-01,2023-01-01,Technology,Small,Northeast,Self-serve,False
+LN-0067,2026-09-30,Core,Annual,292.56,93.0,2027-01-01,2023-01-01,Field services,Mid-market,West,Direct,False
+LN-0073,2026-09-30,Core,Annual,214.43,93.0,2027-01-01,2023-01-01,Distribution,Small,Northeast,Self-serve,False
+LN-0075,2026-09-30,Growth,Annual,517.96,93.0,2027-01-01,2023-01-01,Distribution,Small,Central,Referral,False
+LN-0076,2026-09-30,Core,Annual,249.88,93.0,2027-01-01,2023-01-01,Manufacturing,Small,South,Direct,False
+LN-0079,2026-09-30,Core,Annual,236.31,93.0,2027-01-01,2023-01-01,Business services,Small,Northeast,Partner,False
+LN-0086,2026-09-30,Growth,Annual,510.19,93.0,2027-01-01,2023-01-01,Technology,Mid-market,Central,Self-serve,False
+LN-0094,2026-09-30,Growth,Annual,520.26,93.0,2027-01-01,2023-01-01,Distribution,Small,South,Self-serve,False
+LN-0097,2026-09-30,Growth,Annual,576.87,93.0,2027-01-01,2023-01-01,Business services,Upper SMB,West,Referral,False
+LN-0098,2026-09-30,Growth,Annual,630.01,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Northeast,Referral,False
+LN-0100,2026-09-30,Core,Annual,294.41,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,West,Self-serve,False
+LN-0104,2026-09-30,Core,Annual,263.24,93.0,2027-01-01,2023-01-01,Business services,Small,Northeast,Self-serve,False
+LN-0110,2026-09-30,Core,Annual,217.26,93.0,2027-01-01,2023-01-01,Field services,Small,South,Partner,False
+LN-0111,2026-09-30,Scale,Annual,1177.16,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,West,Self-serve,False
+LN-0112,2026-09-30,Core,Annual,235.2,93.0,2027-01-01,2023-01-01,Technology,Mid-market,Central,Referral,False
+LN-0113,2026-09-30,Scale,Annual,870.65,93.0,2027-01-01,2023-01-01,Field services,Mid-market,West,Direct,False
+LN-0123,2026-09-30,Core,Annual,287.89,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,Central,Direct,False
+LN-0127,2026-09-30,Scale,Annual,1093.65,93.0,2027-01-01,2023-01-01,Technology,Mid-market,West,Self-serve,False
+LN-0128,2026-09-30,Scale,Annual,1254.68,93.0,2027-01-01,2023-01-01,Business services,Upper SMB,West,Direct,False
+LN-0129,2026-09-30,Scale,Annual,1125.19,93.0,2027-01-01,2023-01-01,Manufacturing,Upper SMB,Northeast,Direct,False
+LN-0130,2026-09-30,Growth,Annual,609.22,93.0,2027-01-01,2023-01-01,Field services,Mid-market,South,Referral,False
+LN-0133,2026-09-30,Growth,Annual,551.11,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Central,Referral,False
+LN-0134,2026-09-30,Scale,Annual,1069.66,93.0,2027-01-01,2023-01-01,Business services,Mid-market,West,Partner,False
+LN-0136,2026-09-30,Scale,Annual,1261.33,93.0,2027-01-01,2023-01-01,Field services,Upper SMB,Central,Direct,False
+LN-0139,2026-09-30,Scale,Annual,872.06,93.0,2027-01-01,2023-01-01,Business services,Mid-market,Northeast,Direct,False
+LN-0141,2026-09-30,Scale,Annual,998.34,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Direct,False
+LN-0145,2026-09-30,Growth,Annual,446.61,93.0,2027-01-01,2023-01-01,Distribution,Small,South,Direct,False
+LN-0147,2026-09-30,Core,Annual,223.15,93.0,2027-01-01,2023-01-01,Manufacturing,Small,Northeast,Self-serve,False
+LN-0155,2026-09-30,Growth,Annual,534.52,93.0,2027-01-01,2023-01-01,Distribution,Small,Central,Direct,False
+LN-0160,2026-09-30,Scale,Annual,1301.68,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,Central,Self-serve,False
+LN-0162,2026-09-30,Scale,Annual,1283.39,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,Northeast,Partner,False
+LN-0164,2026-09-30,Core,Annual,265.7,93.0,2027-01-01,2023-01-01,Business services,Mid-market,Central,Referral,False
+LN-0165,2026-09-30,Growth,Annual,595.72,93.0,2027-01-01,2023-01-01,Distribution,Mid-market,Central,Direct,False
+LN-0173,2026-09-30,Scale,Annual,1320.29,93.0,2027-01-01,2023-01-01,Manufacturing,Upper SMB,Central,Partner,False
+LN-0179,2026-09-30,Core,Annual,223.25,93.0,2027-01-01,2023-01-01,Manufacturing,Small,West,Direct,False
+LN-0184,2026-09-30,Core,Annual,214.2,93.0,2027-01-01,2023-01-01,Business services,Small,Central,Self-serve,False
+LN-0186,2026-09-30,Growth,Monthly,593.36,,,2023-01-01,Business services,Mid-market,West,Direct,True
+LN-0193,2026-09-30,Core,Annual,215.57,93.0,2027-01-01,2023-01-01,Technology,Small,South,Partner,False
+LN-0198,2026-09-30,Core,Annual,288.77,93.0,2027-01-01,2023-01-01,Business services,Mid-market,West,Self-serve,False
+LN-0199,2026-09-30,Core,Annual,228.65,93.0,2027-01-01,2023-01-01,Technology,Mid-market,South,Partner,False
+LN-0204,2026-09-30,Scale,Annual,1181.46,93.0,2027-01-01,2023-01-01,Field services,Upper SMB,West,Direct,False
+LN-0205,2026-09-30,Scale,Annual,1267.02,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,West,Referral,False
+LN-0206,2026-09-30,Growth,Annual,594.34,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,South,Direct,False
+LN-0208,2026-09-30,Core,Annual,271.0,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Central,Partner,False
+LN-0209,2026-09-30,Growth,Annual,443.31,93.0,2027-01-01,2023-01-01,Field services,Small,West,Self-serve,False
+LN-0212,2026-09-30,Growth,Annual,557.36,93.0,2027-01-01,2023-01-01,Technology,Small,South,Direct,False
+LN-0213,2026-09-30,Scale,Annual,1039.97,93.0,2027-01-01,2023-01-01,Distribution,Mid-market,Northeast,Referral,False
+LN-0214,2026-09-30,Scale,Annual,1169.39,93.0,2027-01-01,2023-01-01,Distribution,Upper SMB,Northeast,Direct,False
+LN-0217,2026-09-30,Core,Annual,298.0,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,West,Partner,False
+LN-0224,2026-09-30,Core,Annual,250.08,93.0,2027-01-01,2023-01-01,Field services,Small,South,Direct,False
+LN-0227,2026-09-30,Scale,Annual,839.38,93.0,2027-01-01,2023-01-01,Technology,Small,West,Partner,False
+LN-0228,2026-09-30,Core,Annual,256.23,93.0,2027-01-01,2023-01-01,Manufacturing,Small,West,Direct,False
+LN-0229,2026-09-30,Core,Annual,246.89,93.0,2027-01-01,2023-01-01,Technology,Small,West,Direct,False
+LN-0232,2026-09-30,Scale,Annual,1123.11,93.0,2027-01-01,2023-01-01,Technology,Mid-market,West,Partner,False
+LN-0234,2026-09-30,Growth,Annual,730.29,93.0,2027-01-01,2023-01-01,Field services,Upper SMB,South,Direct,False
+LN-0238,2026-09-30,Core,Annual,235.43,93.0,2027-01-01,2023-01-01,Business services,Small,Central,Referral,False
+LN-0239,2026-09-30,Core,Annual,205.73,93.0,2027-01-01,2023-01-01,Business services,Small,Central,Direct,False
+LN-0240,2026-09-30,Core,Annual,272.58,93.0,2027-01-01,2023-01-01,Technology,Small,Central,Direct,False
+LN-0247,2026-09-30,Core,Annual,286.3,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Northeast,Self-serve,False
+LN-0249,2026-09-30,Scale,Annual,1107.75,93.0,2027-01-01,2023-01-01,Business services,Upper SMB,South,Direct,False
+LN-0255,2026-09-30,Growth,Annual,594.13,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,Central,Referral,False
+LN-0257,2026-09-30,Growth,Monthly,496.12,,,2023-01-01,Distribution,Small,Central,Direct,True
+LN-0258,2026-09-30,Scale,Annual,1129.04,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Self-serve,False
+LN-0264,2026-09-30,Core,Annual,270.03,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Self-serve,False
+LN-0265,2026-09-30,Core,Annual,278.55,93.0,2027-01-01,2023-01-01,Business services,Mid-market,Central,Partner,False
+LN-0274,2026-09-30,Growth,Annual,465.16,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,Northeast,Direct,False
+LN-0275,2026-09-30,Growth,Annual,597.48,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Direct,False
+LN-0280,2026-09-30,Growth,Annual,685.93,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,Central,Self-serve,False
+LN-0281,2026-09-30,Growth,Annual,622.99,93.0,2027-01-01,2023-01-01,Technology,Mid-market,West,Referral,False
+LN-0283,2026-09-30,Growth,Annual,670.97,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,West,Partner,False
+LN-0285,2026-09-30,Core,Annual,262.45,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,West,Referral,False
+LN-0286,2026-09-30,Growth,Annual,421.3,93.0,2027-01-01,2023-01-01,Manufacturing,Small,South,Direct,False
+LN-0288,2026-09-30,Core,Annual,241.95,93.0,2027-01-01,2023-01-01,Field services,Mid-market,South,Direct,False
+LN-0290,2026-09-30,Core,Annual,211.62,93.0,2027-01-01,2023-01-01,Distribution,Small,Northeast,Referral,False
+LN-0291,2026-09-30,Core,Annual,242.52,93.0,2027-01-01,2023-01-01,Field services,Mid-market,West,Direct,False
+LN-0292,2026-09-30,Core,Annual,191.8,93.0,2027-01-01,2023-01-01,Technology,Small,Central,Referral,False
+LN-0297,2026-09-30,Core,Annual,238.76,93.0,2027-01-01,2023-01-01,Business services,Small,Central,Self-serve,False
+LN-0298,2026-09-30,Core,Annual,304.16,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,West,Referral,False
+LN-0299,2026-09-30,Growth,Annual,465.08,93.0,2027-01-01,2023-01-01,Distribution,Mid-market,Central,Referral,False
+LN-0303,2026-09-30,Scale,Annual,1160.18,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Central,Direct,False
+LN-0306,2026-09-30,Growth,Annual,425.4,93.0,2027-01-01,2023-01-01,Distribution,Small,West,Self-serve,False
+LN-0309,2026-09-30,Scale,Annual,1022.69,93.0,2027-01-01,2023-01-01,Technology,Mid-market,South,Direct,False
+LN-0310,2026-09-30,Scale,Annual,1238.89,93.0,2027-01-01,2023-01-01,Distribution,Upper SMB,Central,Partner,False
+LN-0311,2026-09-30,Core,Annual,210.8,93.0,2027-01-01,2023-01-01,Field services,Small,Northeast,Partner,False
+LN-0314,2026-09-30,Scale,Annual,1052.21,93.0,2027-01-01,2023-01-01,Technology,Mid-market,South,Self-serve,False
+LN-0315,2026-09-30,Core,Annual,224.11,93.0,2027-01-01,2023-01-01,Technology,Small,West,Partner,False
+LN-0316,2026-09-30,Core,Annual,274.57,93.0,2027-01-01,2023-01-01,Field services,Mid-market,West,Direct,False
+LN-0323,2026-09-30,Growth,Annual,489.7,93.0,2027-01-01,2023-01-01,Business services,Mid-market,West,Partner,False
+LN-0327,2026-09-30,Scale,Annual,1059.57,93.0,2027-01-01,2023-01-01,Technology,Upper SMB,West,Partner,False
+LN-0331,2026-09-30,Growth,Annual,461.75,93.0,2027-01-01,2023-01-01,Technology,Mid-market,Northeast,Referral,False
+LN-0335,2026-09-30,Core,Annual,248.79,93.0,2027-01-01,2023-01-01,Manufacturing,Small,West,Self-serve,False
+LN-0340,2026-09-30,Core,Annual,254.57,93.0,2027-01-01,2023-01-01,Technology,Mid-market,West,Direct,False
+LN-0341,2026-09-30,Growth,Annual,556.74,93.0,2027-01-01,2023-01-01,Distribution,Small,West,Partner,False
+LN-0342,2026-09-30,Scale,Annual,1288.24,93.0,2027-01-01,2023-01-01,Business services,Upper SMB,Central,Direct,False
+LN-0344,2026-09-30,Core,Annual,231.67,93.0,2027-01-01,2023-01-01,Business services,Small,South,Self-serve,False
+LN-0346,2026-09-30,Core,Annual,263.63,93.0,2027-01-01,2023-01-01,Distribution,Small,Northeast,Self-serve,False
+LN-0347,2026-09-30,Core,Annual,263.66,93.0,2027-01-01,2023-01-01,Business services,Small,South,Referral,False
+LN-0348,2026-09-30,Growth,Annual,443.76,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Referral,False
+LN-0350,2026-09-30,Scale,Annual,1119.27,93.0,2027-01-01,2023-01-01,Business services,Mid-market,South,Direct,False
+LN-0351,2026-09-30,Growth,Annual,564.83,93.0,2027-01-01,2023-01-01,Technology,Mid-market,Northeast,Referral,False
+LN-0354,2026-09-30,Growth,Annual,438.0,93.0,2027-01-01,2023-01-01,Technology,Small,West,Self-serve,False
+LN-0357,2026-09-30,Core,Annual,230.22,93.0,2027-01-01,2023-01-01,Manufacturing,Small,South,Referral,False
+LN-0365,2026-09-30,Core,Annual,260.58,93.0,2027-01-01,2023-01-01,Distribution,Small,Northeast,Direct,False
+LN-0367,2026-09-30,Scale,Annual,1290.21,93.0,2027-01-01,2023-01-01,Manufacturing,Upper SMB,Northeast,Partner,False
+LN-0371,2026-09-30,Core,Annual,322.14,93.0,2027-01-01,2023-01-01,Technology,Mid-market,West,Self-serve,False
+LN-0375,2026-09-30,Core,Annual,208.41,93.0,2027-01-01,2023-01-01,Technology,Small,Northeast,Self-serve,False
+LN-0376,2026-09-30,Growth,Annual,473.49,93.0,2027-01-01,2023-01-01,Distribution,Small,Central,Direct,False
+LN-0377,2026-09-30,Scale,Annual,1153.5,93.0,2027-01-01,2023-01-01,Field services,Mid-market,West,Self-serve,False
+LN-0381,2026-09-30,Scale,Annual,1094.36,93.0,2027-01-01,2023-01-01,Technology,Mid-market,Central,Direct,False
+LN-0388,2026-09-30,Growth,Annual,461.76,93.0,2027-01-01,2023-01-01,Field services,Mid-market,Central,Self-serve,False
+LN-0392,2026-09-30,Core,Annual,279.42,93.0,2027-01-01,2023-01-01,Field services,Small,Northeast,Direct,False
+LN-0393,2026-09-30,Growth,Annual,521.46,93.0,2027-01-01,2023-01-01,Distribution,Mid-market,South,Self-serve,False
+LN-0394,2026-09-30,Core,Annual,238.75,93.0,2027-01-01,2023-01-01,Technology,Mid-market,South,Direct,False
+LN-0395,2026-09-30,Core,Annual,241.13,93.0,2027-01-01,2023-01-01,Manufacturing,Mid-market,Northeast,Partner,False
+LN-0398,2026-09-30,Scale,Annual,1280.46,93.0,2027-01-01,2023-01-01,Manufacturing,Upper SMB,Central,Direct,False
+LN-0405,2026-09-30,Scale,Annual,1165.58,93.0,2027-01-01,2023-01-01,Business services,Mid-market,West,Direct,False
+LN-0406,2026-09-30,Growth,Annual,522.35,93.0,2027-01-01,2023-01-01,Distribution,Mid-market,South,Referral,False
+LN-0663,2026-09-30,Growth,Annual,489.37,93.0,2027-01-01,2024-01-01,Technology,Small,South,Referral,False
+LN-0664,2026-09-30,Scale,Annual,1050.97,93.0,2027-01-01,2024-01-01,Manufacturing,Upper SMB,Central,Self-serve,False
+LN-0665,2026-09-30,Growth,Annual,532.41,93.0,2027-01-01,2024-01-01,Manufacturing,Mid-market,Northeast,Partner,False
+LN-0667,2026-09-30,Scale,Annual,1058.6,93.0,2027-01-01,2024-01-01,Field services,Upper SMB,Central,Referral,False
+LN-0669,2026-09-30,Core,Annual,217.18,93.0,2027-01-01,2024-01-01,Field services,Small,Central,Referral,False
+LN-0671,2026-09-30,Scale,Annual,908.58,93.0,2027-01-01,2024-01-01,Field services,Mid-market,West,Self-serve,False
+LN-0673,2026-09-30,Scale,Annual,1272.24,93.0,2027-01-01,2024-01-01,Business services,Upper SMB,Central,Partner,False
+LN-0674,2026-09-30,Growth,Annual,555.56,93.0,2027-01-01,2024-01-01,Business services,Mid-market,West,Referral,False
+LN-0676,2026-09-30,Core,Annual,281.77,93.0,2027-01-01,2024-01-01,Business services,Small,West,Self-serve,False
+LN-0678,2026-09-30,Scale,Annual,898.38,93.0,2027-01-01,2024-01-01,Distribution,Mid-market,Central,Self-serve,False
+LN-0681,2026-09-30,Core,Annual,233.07,93.0,2027-01-01,2024-01-01,Business services,Small,South,Direct,False
+LN-0683,2026-09-30,Core,Annual,239.53,93.0,2027-01-01,2024-01-01,Field services,Mid-market,Central,Direct,False
+LN-0966,2026-09-30,Core,Annual,233.73,93.0,2027-01-01,2025-01-01,Manufacturing,Mid-market,West,Self-serve,False
+LN-0970,2026-09-30,Growth,Annual,469.99,93.0,2027-01-01,2025-01-01,Business services,Mid-market,West,Self-serve,False
+LN-0971,2026-09-30,Growth,Annual,700.93,93.0,2027-01-01,2025-01-01,Distribution,Upper SMB,West,Referral,False
+LN-0972,2026-09-30,Scale,Annual,975.98,93.0,2027-01-01,2025-01-01,Business services,Upper SMB,Central,Referral,False
+LN-0973,2026-09-30,Growth,Annual,466.14,93.0,2027-01-01,2025-01-01,Business services,Mid-market,Central,Partner,False
+LN-0974,2026-09-30,Growth,Monthly,615.74,,,2025-01-01,Field services,Small,South,Self-serve,True
+LN-0978,2026-09-30,Growth,Monthly,484.9,,,2025-01-01,Manufacturing,Small,West,Referral,True
+LN-0979,2026-09-30,Growth,Annual,543.34,93.0,2027-01-01,2025-01-01,Field services,Mid-market,South,Direct,False
+LN-0982,2026-09-30,Growth,Annual,593.76,93.0,2027-01-01,2025-01-01,Technology,Mid-market,Central,Referral,False
+LN-0983,2026-09-30,Growth,Annual,549.22,93.0,2027-01-01,2025-01-01,Business services,Small,South,Self-serve,False
+LN-0986,2026-09-30,Core,Annual,252.41,93.0,2027-01-01,2025-01-01,Field services,Small,West,Direct,False
+LN-0992,2026-09-30,Growth,Annual,495.15,93.0,2027-01-01,2025-01-01,Technology,Mid-market,West,Referral,False
+LN-0994,2026-09-30,Core,Annual,252.06,93.0,2027-01-01,2025-01-01,Distribution,Small,West,Self-serve,False
+LN-0996,2026-09-30,Growth,Annual,538.91,93.0,2027-01-01,2025-01-01,Business services,Mid-market,South,Direct,False
+LN-1362,2026-09-30,Core,Annual,220.46,93.0,2027-01-01,2026-01-01,Business services,Small,South,Referral,False
+LN-1363,2026-09-30,Core,Monthly,292.73,,,2026-01-01,Distribution,Small,West,Referral,True
+LN-1364,2026-09-30,Scale,Annual,1220.96,93.0,2027-01-01,2026-01-01,Distribution,Upper SMB,South,Partner,False
+LN-1365,2026-09-30,Core,Annual,251.95,93.0,2027-01-01,2026-01-01,Business services,Small,Northeast,Direct,False
+LN-1366,2026-09-30,Core,Annual,284.76,93.0,2027-01-01,2026-01-01,Technology,Mid-market,South,Direct,False
+LN-1369,2026-09-30,Core,Monthly,268.58,,,2026-01-01,Distribution,Small,West,Partner,True
+LN-1370,2026-09-30,Scale,Annual,1137.99,93.0,2027-01-01,2026-01-01,Business services,Upper SMB,Central,Partner,False
+LN-1371,2026-09-30,Scale,Annual,1247.57,93.0,2027-01-01,2026-01-01,Distribution,Upper SMB,South,Referral,False
+LN-1372,2026-09-30,Growth,Monthly,569.17,,,2026-01-01,Business services,Mid-market,Northeast,Self-serve,True
+LN-1373,2026-09-30,Scale,Annual,1231.64,93.0,2027-01-01,2026-01-01,Field services,Upper SMB,West,Partner,False
+LN-1374,2026-09-30,Growth,Annual,467.86,93.0,2027-01-01,2026-01-01,Field services,Mid-market,Northeast,Direct,False
+LN-1375,2026-09-30,Core,Annual,201.93,93.0,2027-01-01,2026-01-01,Technology,Small,Central,Referral,False
+LN-1377,2026-09-30,Core,Monthly,239.22,,,2026-01-01,Field services,Small,Northeast,Self-serve,True
+LN-1379,2026-09-30,Scale,Annual,949.69,93.0,2027-01-01,2026-01-01,Technology,Upper SMB,Central,Referral,False
+LN-1380,2026-09-30,Core,Annual,245.84,93.0,2027-01-01,2026-01-01,Technology,Small,Central,Self-serve,False
+LN-1381,2026-09-30,Core,Monthly,241.09,,,2026-01-01,Distribution,Small,Central,Self-serve,True
+LN-1383,2026-09-30,Growth,Annual,603.2,93.0,2027-01-01,2026-01-01,Business services,Mid-market,South,Direct,False
+LN-1384,2026-09-30,Core,Annual,266.73,93.0,2027-01-01,2026-01-01,Field services,Mid-market,South,Referral,False
+LN-1385,2026-09-30,Core,Monthly,271.12,,,2026-01-01,Manufacturing,Small,West,Referral,True
+LN-1387,2026-09-30,Core,Monthly,274.7,,,2026-01-01,Business services,Small,Northeast,Self-serve,True
+LN-1388,2026-09-30,Core,Annual,203.29,93.0,2027-01-01,2026-01-01,Manufacturing,Small,South,Direct,False
+LN-1389,2026-09-30,Scale,Annual,954.66,93.0,2027-01-01,2026-01-01,Field services,Upper SMB,Northeast,Self-serve,False
+LN-1390,2026-09-30,Growth,Monthly,579.3,,,2026-01-01,Manufacturing,Small,Northeast,Self-serve,True
+LN-1392,2026-09-30,Core,Monthly,240.76,,,2026-01-01,Business services,Small,Central,Direct,True
+LN-1393,2026-09-30,Growth,Monthly,651.21,,,2026-01-01,Manufacturing,Mid-market,South,Self-serve,True
+LN-1394,2026-09-30,Growth,Monthly,525.85,,,2026-01-01,Distribution,Small,Northeast,Direct,True
+LN-1395,2026-09-30,Growth,Monthly,625.89,,,2026-01-01,Business services,Mid-market,Northeast,Referral,True
+LN-1396,2026-09-30,Core,Monthly,263.85,,,2026-01-01,Distribution,Small,Central,Self-serve,True
+LN-1397,2026-09-30,Core,Annual,205.83,93.0,2027-01-01,2026-01-01,Business services,Small,South,Partner,False
+LN-1399,2026-09-30,Growth,Monthly,632.11,,,2026-01-01,Technology,Mid-market,South,Self-serve,True
+LN-0411,2026-09-30,Growth,Annual,435.88,124.0,2027-02-01,2023-02-01,Technology,Small,West,Direct,False
+LN-0412,2026-09-30,Core,Annual,236.59,124.0,2027-02-01,2023-02-01,Field services,Small,Northeast,Direct,False
+LN-0414,2026-09-30,Scale,Annual,1126.88,124.0,2027-02-01,2023-02-01,Technology,Mid-market,Northeast,Direct,False
+LN-0418,2026-09-30,Core,Annual,247.09,124.0,2027-02-01,2023-02-01,Business services,Small,South,Referral,False
+LN-0421,2026-09-30,Growth,Annual,594.56,124.0,2027-02-01,2023-02-01,Field services,Upper SMB,Central,Referral,False
+LN-0423,2026-09-30,Scale,Annual,1046.33,124.0,2027-02-01,2023-02-01,Business services,Mid-market,Northeast,Self-serve,False
+LN-0425,2026-09-30,Core,Annual,231.79,124.0,2027-02-01,2023-02-01,Technology,Small,West,Direct,False
+LN-0427,2026-09-30,Core,Annual,213.24,124.0,2027-02-01,2023-02-01,Technology,Small,Central,Self-serve,False
+LN-0428,2026-09-30,Growth,Annual,462.6,124.0,2027-02-01,2023-02-01,Business services,Small,Central,Partner,False
+LN-0432,2026-09-30,Growth,Annual,421.65,124.0,2027-02-01,2023-02-01,Manufacturing,Small,Northeast,Referral,False
+LN-0538,2026-09-30,Growth,Monthly,609.95,,,2023-08-01,Business services,Small,South,Self-serve,True
+LN-0541,2026-09-30,Growth,Monthly,769.52,,,2023-08-01,Business services,Upper SMB,South,Referral,True
+LN-0545,2026-09-30,Growth,Monthly,528.08,,,2023-08-01,Manufacturing,Small,Northeast,Referral,True
+LN-0619,2026-09-30,Growth,Monthly,608.91,,,2023-11-01,Business services,Small,Northeast,Self-serve,True
+LN-0685,2026-09-30,Growth,Annual,513.63,124.0,2027-02-01,2024-02-01,Technology,Small,Central,Direct,False
+LN-0689,2026-09-30,Core,Annual,241.05,124.0,2027-02-01,2024-02-01,Field services,Mid-market,West,Partner,False
+LN-0693,2026-09-30,Growth,Annual,500.14,124.0,2027-02-01,2024-02-01,Business services,Mid-market,South,Partner,False
+LN-0697,2026-09-30,Core,Annual,203.97,124.0,2027-02-01,2024-02-01,Manufacturing,Small,West,Partner,False
+LN-0699,2026-09-30,Core,Annual,261.98,124.0,2027-02-01,2024-02-01,Business services,Mid-market,Northeast,Self-serve,False
+LN-0700,2026-09-30,Growth,Annual,557.67,124.0,2027-02-01,2024-02-01,Technology,Mid-market,West,Self-serve,False
+LN-0702,2026-09-30,Core,Annual,210.88,124.0,2027-02-01,2024-02-01,Distribution,Small,Northeast,Direct,False
+LN-0837,2026-09-30,Core,Monthly,314.25,,,2024-08-01,Technology,Mid-market,Central,Referral,True
+LN-0997,2026-09-30,Scale,Annual,992.96,124.0,2027-02-01,2025-02-01,Business services,Mid-market,South,Direct,False
+LN-0998,2026-09-30,Scale,Monthly,1009.68,,,2025-02-01,Field services,Small,Northeast,Partner,True
+LN-0999,2026-09-30,Growth,Annual,446.67,124.0,2027-02-01,2025-02-01,Distribution,Mid-market,South,Referral,False
+LN-1000,2026-09-30,Growth,Annual,477.14,124.0,2027-02-01,2025-02-01,Manufacturing,Mid-market,South,Self-serve,False
+LN-1012,2026-09-30,Growth,Annual,501.34,124.0,2027-02-01,2025-02-01,Technology,Mid-market,West,Direct,False
+LN-1014,2026-09-30,Growth,Annual,555.06,124.0,2027-02-01,2025-02-01,Technology,Mid-market,South,Partner,False
+LN-1016,2026-09-30,Scale,Annual,1239.4,124.0,2027-02-01,2025-02-01,Field services,Upper SMB,Central,Self-serve,False
+LN-1018,2026-09-30,Growth,Annual,458.46,124.0,2027-02-01,2025-02-01,Business services,Small,Central,Direct,False
+LN-1021,2026-09-30,Growth,Annual,444.9,124.0,2027-02-01,2025-02-01,Field services,Small,Northeast,Partner,False
+LN-1022,2026-09-30,Growth,Annual,475.77,124.0,2027-02-01,2025-02-01,Technology,Mid-market,South,Self-serve,False
+LN-1313,2026-09-30,Growth,Monthly,651.52,,,2025-11-01,Business services,Mid-market,Central,Self-serve,True
+LN-1402,2026-09-30,Core,Monthly,308.7,,,2026-02-01,Manufacturing,Small,Central,Partner,True
+LN-1403,2026-09-30,Core,Monthly,312.81,,,2026-02-01,Manufacturing,Mid-market,Central,Partner,True
+LN-1404,2026-09-30,Scale,Monthly,1245.97,,,2026-02-01,Business services,Upper SMB,West,Referral,True
+LN-1405,2026-09-30,Core,Annual,299.65,124.0,2027-02-01,2026-02-01,Distribution,Mid-market,West,Self-serve,False
+LN-1406,2026-09-30,Growth,Monthly,556.43,,,2026-02-01,Manufacturing,Mid-market,South,Referral,True
+LN-1407,2026-09-30,Scale,Monthly,987.57,,,2026-02-01,Business services,Mid-market,South,Partner,True
+LN-1409,2026-09-30,Core,Annual,234.19,124.0,2027-02-01,2026-02-01,Technology,Small,South,Referral,False
+LN-1410,2026-09-30,Core,Monthly,221.56,,,2026-02-01,Manufacturing,Small,West,Self-serve,True
+LN-1411,2026-09-30,Core,Monthly,277.63,,,2026-02-01,Business services,Small,West,Partner,True
+LN-1412,2026-09-30,Growth,Annual,585.61,124.0,2027-02-01,2026-02-01,Technology,Mid-market,Central,Partner,False
+LN-1413,2026-09-30,Core,Monthly,275.19,,,2026-02-01,Technology,Small,Central,Direct,True
+LN-1415,2026-09-30,Growth,Monthly,650.49,,,2026-02-01,Distribution,Mid-market,Northeast,Partner,True
+LN-1416,2026-09-30,Core,Monthly,264.81,,,2026-02-01,Technology,Small,Central,Referral,True
+LN-1417,2026-09-30,Core,Monthly,232.46,,,2026-02-01,Technology,Small,South,Self-serve,True
+LN-1419,2026-09-30,Scale,Annual,974.13,124.0,2027-02-01,2026-02-01,Business services,Upper SMB,West,Direct,False
+LN-1420,2026-09-30,Core,Monthly,248.2,,,2026-02-01,Distribution,Small,South,Referral,True
+LN-1421,2026-09-30,Core,Monthly,291.9,,,2026-02-01,Field services,Small,Northeast,Self-serve,True
+LN-1422,2026-09-30,Scale,Monthly,1168.87,,,2026-02-01,Field services,Upper SMB,Northeast,Referral,True
+LN-1423,2026-09-30,Core,Annual,259.3,124.0,2027-02-01,2026-02-01,Manufacturing,Small,West,Referral,False
+LN-1424,2026-09-30,Growth,Monthly,668.67,,,2026-02-01,Distribution,Mid-market,West,Direct,True
+LN-1425,2026-09-30,Growth,Monthly,582.35,,,2026-02-01,Manufacturing,Small,Central,Self-serve,True
+LN-1427,2026-09-30,Growth,Annual,589.85,124.0,2027-02-01,2026-02-01,Manufacturing,Mid-market,South,Self-serve,False
+LN-1428,2026-09-30,Growth,Annual,545.75,124.0,2027-02-01,2026-02-01,Business services,Mid-market,South,Direct,False
+LN-1429,2026-09-30,Scale,Annual,1030.42,124.0,2027-02-01,2026-02-01,Business services,Upper SMB,West,Partner,False
+LN-1430,2026-09-30,Growth,Annual,493.97,124.0,2027-02-01,2026-02-01,Manufacturing,Small,Northeast,Partner,False
+LN-1431,2026-09-30,Core,Monthly,273.52,,,2026-02-01,Distribution,Small,West,Self-serve,True
+LN-1432,2026-09-30,Scale,Monthly,1051.14,,,2026-02-01,Technology,Mid-market,South,Direct,True
+LN-1433,2026-09-30,Core,Annual,263.26,124.0,2027-02-01,2026-02-01,Field services,Small,South,Referral,False
+LN-1434,2026-09-30,Growth,Annual,454.22,124.0,2027-02-01,2026-02-01,Technology,Mid-market,Northeast,Self-serve,False
+LN-1435,2026-09-30,Core,Monthly,235.41,,,2026-02-01,Field services,Small,West,Self-serve,True
+LN-1436,2026-09-30,Growth,Monthly,599.22,,,2026-02-01,Manufacturing,Mid-market,Northeast,Referral,True
+LN-1437,2026-09-30,Growth,Annual,584.5,124.0,2027-02-01,2026-02-01,Technology,Mid-market,Central,Referral,False
+LN-1438,2026-09-30,Core,Monthly,247.95,,,2026-02-01,Manufacturing,Small,Central,Self-serve,True
+LN-1440,2026-09-30,Growth,Annual,433.24,124.0,2027-02-01,2026-02-01,Manufacturing,Small,Northeast,Direct,False
+LN-1441,2026-09-30,Core,Monthly,263.94,,,2026-02-01,Technology,Small,Central,Direct,True
+LN-1442,2026-09-30,Core,Annual,212.13,124.0,2027-02-01,2026-02-01,Manufacturing,Small,South,Referral,False
+LN-1443,2026-09-30,Core,Monthly,250.19,,,2026-02-01,Business services,Small,Central,Partner,True
+LN-1444,2026-09-30,Core,Monthly,340.96,,,2026-02-01,Technology,Mid-market,Central,Self-serve,True
+LN-1446,2026-09-30,Core,Monthly,313.95,,,2026-02-01,Business services,Small,West,Partner,True
+LN-1447,2026-09-30,Core,Annual,249.45,124.0,2027-02-01,2026-02-01,Field services,Small,Northeast,Partner,False
+LN-0438,2026-09-30,Core,Annual,232.9,152.0,2027-03-01,2023-03-01,Manufacturing,Small,Northeast,Partner,False
+LN-0439,2026-09-30,Scale,Annual,928.07,152.0,2027-03-01,2023-03-01,Technology,Mid-market,Central,Direct,False
+LN-0442,2026-09-30,Core,Annual,259.93,152.0,2027-03-01,2023-03-01,Business services,Mid-market,Central,Partner,False
+LN-0444,2026-09-30,Core,Annual,283.84,152.0,2027-03-01,2023-03-01,Business services,Small,Central,Self-serve,False
+LN-0445,2026-09-30,Growth,Annual,496.85,152.0,2027-03-01,2023-03-01,Manufacturing,Small,South,Referral,False
+LN-0451,2026-09-30,Growth,Annual,471.35,152.0,2027-03-01,2023-03-01,Manufacturing,Small,Northeast,Partner,False
+LN-0454,2026-09-30,Core,Annual,194.52,152.0,2027-03-01,2023-03-01,Manufacturing,Small,Central,Self-serve,False
+LN-0458,2026-09-30,Scale,Annual,1012.53,152.0,2027-03-01,2023-03-01,Business services,Upper SMB,South,Self-serve,False
+LN-0459,2026-09-30,Growth,Annual,535.75,152.0,2027-03-01,2023-03-01,Manufacturing,Mid-market,South,Partner,False
+LN-0576,2026-09-30,Scale,Monthly,1000.53,,,2023-09-01,Business services,Mid-market,Northeast,Self-serve,True
+LN-0644,2026-09-30,Scale,Monthly,1154.94,,,2023-12-01,Manufacturing,Small,Central,Referral,True
+LN-0705,2026-09-30,Growth,Annual,431.92,152.0,2027-03-01,2024-03-01,Manufacturing,Small,South,Referral,False
+LN-0712,2026-09-30,Core,Annual,273.6,152.0,2027-03-01,2024-03-01,Business services,Mid-market,Northeast,Partner,False
+LN-0716,2026-09-30,Core,Annual,254.9,152.0,2027-03-01,2024-03-01,Field services,Small,West,Referral,False
+LN-0723,2026-09-30,Core,Annual,250.72,152.0,2027-03-01,2024-03-01,Business services,Small,South,Self-serve,False
+LN-0724,2026-09-30,Core,Monthly,305.47,,,2024-03-01,Business services,Small,Northeast,Self-serve,True
+LN-0726,2026-09-30,Growth,Annual,558.93,152.0,2027-03-01,2024-03-01,Manufacturing,Small,Central,Direct,False
+LN-0727,2026-09-30,Growth,Annual,503.15,152.0,2027-03-01,2024-03-01,Manufacturing,Mid-market,Northeast,Self-serve,False
+LN-0730,2026-09-30,Core,Annual,305.17,152.0,2027-03-01,2024-03-01,Technology,Mid-market,West,Referral,False
+LN-0732,2026-09-30,Growth,Annual,467.96,152.0,2027-03-01,2024-03-01,Business services,Mid-market,Northeast,Referral,False
+LN-0733,2026-09-30,Core,Annual,245.22,152.0,2027-03-01,2024-03-01,Business services,Small,West,Self-serve,False
+LN-0792,2026-09-30,Growth,Monthly,474.16,,,2024-06-01,Business services,Small,South,Partner,True
+LN-1026,2026-09-30,Core,Annual,218.27,152.0,2027-03-01,2025-03-01,Manufacturing,Small,South,Direct,False
+LN-1027,2026-09-30,Core,Annual,217.99,152.0,2027-03-01,2025-03-01,Business services,Small,West,Referral,False
+LN-1032,2026-09-30,Scale,Monthly,1116.53,,,2025-03-01,Manufacturing,Small,Central,Referral,True
+LN-1033,2026-09-30,Growth,Annual,540.08,152.0,2027-03-01,2025-03-01,Technology,Mid-market,Central,Self-serve,False
+LN-1036,2026-09-30,Growth,Annual,574.42,152.0,2027-03-01,2025-03-01,Business services,Mid-market,West,Referral,False
+LN-1038,2026-09-30,Core,Annual,222.68,152.0,2027-03-01,2025-03-01,Business services,Small,Central,Self-serve,False
+LN-1039,2026-09-30,Scale,Annual,1296.11,152.0,2027-03-01,2025-03-01,Manufacturing,Upper SMB,Central,Self-serve,False
+LN-1040,2026-09-30,Growth,Annual,714.77,152.0,2027-03-01,2025-03-01,Distribution,Upper SMB,Central,Partner,False
+LN-1041,2026-09-30,Core,Annual,240.15,152.0,2027-03-01,2025-03-01,Field services,Small,Central,Self-serve,False
+LN-1045,2026-09-30,Core,Annual,196.36,152.0,2027-03-01,2025-03-01,Business services,Small,Central,Referral,False
+LN-1046,2026-09-30,Growth,Annual,499.13,152.0,2027-03-01,2025-03-01,Distribution,Mid-market,West,Direct,False
+LN-1048,2026-09-30,Core,Annual,232.67,152.0,2027-03-01,2025-03-01,Business services,Small,West,Direct,False
+LN-1051,2026-09-30,Core,Annual,261.06,152.0,2027-03-01,2025-03-01,Manufacturing,Small,South,Self-serve,False
+LN-1124,2026-09-30,Growth,Monthly,639.71,,,2025-06-01,Field services,Upper SMB,Central,Partner,True
+LN-1337,2026-09-30,Scale,Monthly,926.22,,,2025-12-01,Field services,Small,West,Self-serve,True
+LN-1449,2026-09-30,Core,Monthly,297.05,,,2026-03-01,Technology,Small,South,Referral,True
+LN-1450,2026-09-30,Core,Monthly,267.99,,,2026-03-01,Business services,Small,West,Referral,True
+LN-1451,2026-09-30,Core,Monthly,235.39,,,2026-03-01,Distribution,Small,Central,Partner,True
+LN-1452,2026-09-30,Core,Monthly,282.84,,,2026-03-01,Business services,Small,West,Direct,True
+LN-1454,2026-09-30,Growth,Annual,631.09,152.0,2027-03-01,2026-03-01,Manufacturing,Mid-market,Northeast,Direct,False
+LN-1455,2026-09-30,Scale,Monthly,1267.34,,,2026-03-01,Technology,Mid-market,West,Partner,True
+LN-1456,2026-09-30,Core,Annual,297.58,152.0,2027-03-01,2026-03-01,Business services,Mid-market,Central,Self-serve,False
+LN-1457,2026-09-30,Core,Annual,201.63,152.0,2027-03-01,2026-03-01,Manufacturing,Small,Central,Referral,False
+LN-1458,2026-09-30,Scale,Annual,979.38,152.0,2027-03-01,2026-03-01,Field services,Upper SMB,Central,Referral,False
+LN-1459,2026-09-30,Scale,Annual,1031.18,152.0,2027-03-01,2026-03-01,Field services,Upper SMB,West,Self-serve,False
+LN-1460,2026-09-30,Growth,Monthly,771.76,,,2026-03-01,Technology,Upper SMB,Northeast,Self-serve,True
+LN-1462,2026-09-30,Growth,Annual,499.52,152.0,2027-03-01,2026-03-01,Distribution,Mid-market,West,Direct,False
+LN-1463,2026-09-30,Growth,Annual,475.49,152.0,2027-03-01,2026-03-01,Technology,Mid-market,Northeast,Direct,False
+LN-1464,2026-09-30,Core,Annual,203.45,152.0,2027-03-01,2026-03-01,Manufacturing,Small,West,Self-serve,False
+LN-1465,2026-09-30,Core,Annual,219.15,152.0,2027-03-01,2026-03-01,Distribution,Small,South,Direct,False
+LN-1466,2026-09-30,Core,Annual,196.48,152.0,2027-03-01,2026-03-01,Business services,Small,Central,Direct,False
+LN-1469,2026-09-30,Core,Monthly,237.21,,,2026-03-01,Technology,Small,West,Direct,True
+LN-1470,2026-09-30,Scale,Annual,1060.89,152.0,2027-03-01,2026-03-01,Business services,Upper SMB,Central,Self-serve,False
+LN-1471,2026-09-30,Core,Monthly,279.87,,,2026-03-01,Technology,Small,Northeast,Direct,True
+LN-1472,2026-09-30,Core,Monthly,297.22,,,2026-03-01,Business services,Mid-market,Central,Referral,True
+LN-1473,2026-09-30,Scale,Annual,1224.5,152.0,2027-03-01,2026-03-01,Technology,Upper SMB,South,Self-serve,False
+LN-1474,2026-09-30,Core,Monthly,271.87,,,2026-03-01,Distribution,Small,Northeast,Referral,True
+LN-1475,2026-09-30,Growth,Monthly,662.47,,,2026-03-01,Distribution,Mid-market,Central,Direct,True
+LN-1476,2026-09-30,Core,Monthly,254.2,,,2026-03-01,Manufacturing,Small,South,Direct,True
+LN-1477,2026-09-30,Core,Monthly,238.01,,,2026-03-01,Business services,Small,Central,Direct,True
+LN-0087,2026-09-30,Core,Monthly,264.49,,,2023-01-01,Technology,Mid-market,South,Referral,True
+LN-0161,2026-09-30,Growth,Monthly,597.26,,,2023-01-01,Technology,Small,Northeast,Referral,True
+LN-0187,2026-09-30,Scale,Monthly,1132.89,,,2023-01-01,Distribution,Small,Northeast,Self-serve,True
+LN-0231,2026-09-30,Growth,Monthly,536.3,,,2023-01-01,Manufacturing,Small,Northeast,Partner,True
+LN-0300,2026-09-30,Scale,Monthly,1116.83,,,2023-01-01,Technology,Mid-market,Northeast,Self-serve,True
+LN-0321,2026-09-30,Core,Monthly,314.23,,,2023-01-01,Distribution,Mid-market,West,Partner,True
+LN-0349,2026-09-30,Growth,Monthly,666.39,,,2023-01-01,Field services,Mid-market,Central,Self-serve,True
+LN-0358,2026-09-30,Growth,Monthly,503.85,,,2023-01-01,Manufacturing,Small,South,Referral,True
+LN-0359,2026-09-30,Scale,Monthly,1045.52,,,2023-01-01,Business services,Mid-market,West,Partner,True
+LN-0463,2026-09-30,Core,Annual,305.03,183.0,2027-04-01,2023-04-01,Technology,Mid-market,Central,Partner,False
+LN-0472,2026-09-30,Core,Annual,235.87,183.0,2027-04-01,2023-04-01,Distribution,Small,West,Referral,False
+LN-0474,2026-09-30,Scale,Annual,989.33,183.0,2027-04-01,2023-04-01,Distribution,Upper SMB,West,Self-serve,False
+LN-0476,2026-09-30,Core,Annual,230.33,183.0,2027-04-01,2023-04-01,Technology,Small,Northeast,Self-serve,False
+LN-0735,2026-09-30,Core,Annual,264.59,183.0,2027-04-01,2024-04-01,Technology,Mid-market,South,Direct,False
+LN-0737,2026-09-30,Growth,Annual,571.25,183.0,2027-04-01,2024-04-01,Business services,Mid-market,South,Partner,False
+LN-0741,2026-09-30,Growth,Annual,605.41,183.0,2027-04-01,2024-04-01,Technology,Mid-market,South,Referral,False
+LN-0743,2026-09-30,Core,Annual,218.16,183.0,2027-04-01,2024-04-01,Business services,Small,South,Direct,False
+LN-0744,2026-09-30,Core,Annual,256.08,183.0,2027-04-01,2024-04-01,Business services,Small,Northeast,Referral,False
+LN-0745,2026-09-30,Growth,Annual,564.57,183.0,2027-04-01,2024-04-01,Business services,Mid-market,South,Partner,False
+LN-0747,2026-09-30,Growth,Monthly,629.78,,,2024-04-01,Manufacturing,Small,Northeast,Partner,True
+LN-0749,2026-09-30,Growth,Annual,604.97,183.0,2027-04-01,2024-04-01,Business services,Mid-market,Northeast,Self-serve,False
+LN-0814,2026-09-30,Scale,Monthly,1064.0,,,2024-07-01,Business services,Small,West,Self-serve,True
+LN-0906,2026-09-30,Growth,Monthly,487.04,,,2024-10-01,Field services,Small,Northeast,Direct,True
+LN-1052,2026-09-30,Growth,Annual,558.39,183.0,2027-04-01,2025-04-01,Business services,Small,West,Referral,False
+LN-1053,2026-09-30,Core,Annual,241.48,183.0,2027-04-01,2025-04-01,Distribution,Mid-market,Northeast,Referral,False
+LN-1054,2026-09-30,Scale,Annual,1068.91,183.0,2027-04-01,2025-04-01,Business services,Upper SMB,Central,Partner,False
+LN-1055,2026-09-30,Growth,Annual,454.23,183.0,2027-04-01,2025-04-01,Manufacturing,Small,West,Direct,False
+LN-1056,2026-09-30,Core,Annual,246.25,183.0,2027-04-01,2025-04-01,Business services,Mid-market,Central,Referral,False
+LN-1059,2026-09-30,Growth,Annual,535.47,183.0,2027-04-01,2025-04-01,Field services,Mid-market,West,Referral,False
+LN-1062,2026-09-30,Scale,Annual,977.91,183.0,2027-04-01,2025-04-01,Technology,Upper SMB,South,Direct,False
+LN-1067,2026-09-30,Scale,Annual,1035.56,183.0,2027-04-01,2025-04-01,Technology,Mid-market,West,Direct,False
+LN-1068,2026-09-30,Core,Monthly,283.38,,,2025-04-01,Technology,Small,Northeast,Direct,True
+LN-1069,2026-09-30,Core,Annual,298.51,183.0,2027-04-01,2025-04-01,Distribution,Mid-market,South,Self-serve,False
+LN-1074,2026-09-30,Core,Monthly,309.97,,,2025-04-01,Business services,Mid-market,Northeast,Direct,True
+LN-1076,2026-09-30,Core,Annual,260.09,183.0,2027-04-01,2025-04-01,Technology,Small,West,Partner,False
+LN-1163,2026-09-30,Scale,Monthly,1174.57,,,2025-07-01,Manufacturing,Small,Central,Partner,True
+LN-1267,2026-09-30,Scale,Monthly,1201.5,,,2025-10-01,Manufacturing,Upper SMB,South,Self-serve,True
+LN-1271,2026-09-30,Growth,Monthly,571.73,,,2025-10-01,Technology,Mid-market,South,Direct,True
+LN-1272,2026-09-30,Growth,Monthly,528.55,,,2025-10-01,Business services,Small,Central,Partner,True
+LN-1478,2026-09-30,Growth,Annual,530.6,183.0,2027-04-01,2026-04-01,Technology,Mid-market,West,Direct,False
+LN-1479,2026-09-30,Core,Monthly,307.74,,,2026-04-01,Technology,Mid-market,Central,Direct,True
+LN-1480,2026-09-30,Core,Monthly,285.41,,,2026-04-01,Field services,Small,South,Direct,True
+LN-1481,2026-09-30,Core,Monthly,291.07,,,2026-04-01,Business services,Small,Northeast,Referral,True
+LN-1482,2026-09-30,Core,Monthly,294.75,,,2026-04-01,Business services,Small,Northeast,Self-serve,True
+LN-1483,2026-09-30,Growth,Monthly,653.53,,,2026-04-01,Business services,Mid-market,Central,Partner,True
+LN-1484,2026-09-30,Growth,Monthly,602.13,,,2026-04-01,Field services,Mid-market,Northeast,Self-serve,True
+LN-1485,2026-09-30,Growth,Annual,521.18,183.0,2027-04-01,2026-04-01,Manufacturing,Mid-market,South,Referral,False
+LN-1486,2026-09-30,Core,Monthly,282.98,,,2026-04-01,Manufacturing,Small,Northeast,Referral,True
+LN-1487,2026-09-30,Core,Annual,243.4,183.0,2027-04-01,2026-04-01,Business services,Small,West,Direct,False
+LN-1489,2026-09-30,Core,Monthly,276.58,,,2026-04-01,Business services,Small,South,Referral,True
+LN-1490,2026-09-30,Core,Monthly,256.64,,,2026-04-01,Technology,Small,Northeast,Partner,True
+LN-1491,2026-09-30,Core,Annual,200.3,183.0,2027-04-01,2026-04-01,Manufacturing,Small,Northeast,Direct,False
+LN-1492,2026-09-30,Scale,Annual,991.36,183.0,2027-04-01,2026-04-01,Field services,Upper SMB,Central,Partner,False
+LN-1493,2026-09-30,Growth,Monthly,591.24,,,2026-04-01,Technology,Mid-market,South,Partner,True
+LN-1495,2026-09-30,Growth,Annual,608.04,183.0,2027-04-01,2026-04-01,Technology,Mid-market,South,Direct,False
+LN-1496,2026-09-30,Core,Annual,235.85,183.0,2027-04-01,2026-04-01,Business services,Small,Central,Partner,False
+LN-1497,2026-09-30,Scale,Monthly,1181.51,,,2026-04-01,Field services,Mid-market,West,Self-serve,True
+LN-1498,2026-09-30,Growth,Monthly,606.76,,,2026-04-01,Manufacturing,Small,South,Direct,True
+LN-1499,2026-09-30,Growth,Monthly,693.71,,,2026-04-01,Technology,Mid-market,South,Direct,True
+LN-1500,2026-09-30,Scale,Annual,1122.6,183.0,2027-04-01,2026-04-01,Technology,Mid-market,West,Direct,False
+LN-1501,2026-09-30,Growth,Monthly,665.52,,,2026-04-01,Manufacturing,Mid-market,West,Direct,True
+LN-1502,2026-09-30,Core,Monthly,253.01,,,2026-04-01,Technology,Small,South,Self-serve,True
+LN-1503,2026-09-30,Growth,Annual,539.31,183.0,2027-04-01,2026-04-01,Field services,Mid-market,West,Referral,False
+LN-1504,2026-09-30,Core,Monthly,281.21,,,2026-04-01,Distribution,Small,Northeast,Referral,True
+LN-1505,2026-09-30,Growth,Annual,458.86,183.0,2027-04-01,2026-04-01,Distribution,Small,Northeast,Referral,False
+LN-1506,2026-09-30,Scale,Annual,1221.85,183.0,2027-04-01,2026-04-01,Field services,Upper SMB,Northeast,Partner,False
+LN-1507,2026-09-30,Scale,Annual,1224.89,183.0,2027-04-01,2026-04-01,Distribution,Upper SMB,Northeast,Partner,False
+LN-1508,2026-09-30,Core,Annual,274.86,183.0,2027-04-01,2026-04-01,Manufacturing,Small,Central,Referral,False
+LN-1509,2026-09-30,Core,Monthly,308.87,,,2026-04-01,Manufacturing,Small,Central,Direct,True
+LN-1511,2026-09-30,Growth,Monthly,571.98,,,2026-04-01,Business services,Mid-market,Central,Partner,True
+LN-0479,2026-09-30,Core,Annual,285.44,213.0,2027-05-01,2023-05-01,Manufacturing,Mid-market,South,Partner,False
+LN-0481,2026-09-30,Scale,Annual,1067.6,213.0,2027-05-01,2023-05-01,Technology,Upper SMB,South,Self-serve,False
+LN-0486,2026-09-30,Core,Annual,270.22,213.0,2027-05-01,2023-05-01,Field services,Mid-market,West,Partner,False
+LN-0489,2026-09-30,Core,Annual,278.49,213.0,2027-05-01,2023-05-01,Technology,Mid-market,Northeast,Direct,False
+LN-0490,2026-09-30,Scale,Annual,1223.39,213.0,2027-05-01,2023-05-01,Field services,Upper SMB,South,Self-serve,False
+LN-0493,2026-09-30,Core,Annual,258.43,213.0,2027-05-01,2023-05-01,Distribution,Small,West,Self-serve,False
+LN-0498,2026-09-30,Scale,Annual,896.56,213.0,2027-05-01,2023-05-01,Technology,Mid-market,Northeast,Direct,False
+LN-0500,2026-09-30,Growth,Annual,553.57,213.0,2027-05-01,2023-05-01,Manufacturing,Mid-market,West,Partner,False
+LN-0558,2026-09-30,Growth,Monthly,499.51,,,2023-08-01,Business services,Small,West,Direct,True
+LN-0686,2026-09-30,Core,Monthly,216.72,,,2024-02-01,Field services,Small,Northeast,Referral,True
+LN-0757,2026-09-30,Growth,Annual,461.18,213.0,2027-05-01,2024-05-01,Manufacturing,Mid-market,Northeast,Referral,False
+LN-0760,2026-09-30,Growth,Annual,471.25,213.0,2027-05-01,2024-05-01,Manufacturing,Mid-market,West,Self-serve,False
+LN-0764,2026-09-30,Scale,Annual,1252.51,213.0,2027-05-01,2024-05-01,Distribution,Upper SMB,South,Self-serve,False
+LN-0768,2026-09-30,Scale,Annual,871.91,213.0,2027-05-01,2024-05-01,Business services,Mid-market,West,Partner,False
+LN-0770,2026-09-30,Growth,Annual,541.71,213.0,2027-05-01,2024-05-01,Manufacturing,Mid-market,Central,Direct,False
+LN-0775,2026-09-30,Core,Monthly,314.15,,,2024-05-01,Manufacturing,Mid-market,South,Referral,True
+LN-0776,2026-09-30,Scale,Monthly,1184.35,,,2024-05-01,Business services,Mid-market,West,Self-serve,True
+LN-0828,2026-09-30,Growth,Monthly,631.36,,,2024-08-01,Business services,Mid-market,South,Direct,True
+LN-0923,2026-09-30,Growth,Monthly,596.49,,,2024-11-01,Distribution,Mid-market,Northeast,Partner,True
+LN-0933,2026-09-30,Core,Monthly,279.59,,,2024-11-01,Technology,Mid-market,West,Direct,True
+LN-0938,2026-09-30,Growth,Monthly,563.43,,,2024-11-01,Technology,Mid-market,South,Direct,True
+LN-1015,2026-09-30,Growth,Monthly,484.13,,,2025-02-01,Field services,Small,West,Self-serve,True
+LN-1080,2026-09-30,Growth,Annual,468.86,213.0,2027-05-01,2025-05-01,Field services,Mid-market,Central,Self-serve,False
+LN-1081,2026-09-30,Growth,Annual,576.24,213.0,2027-05-01,2025-05-01,Technology,Mid-market,South,Partner,False
+LN-1083,2026-09-30,Core,Annual,196.67,213.0,2027-05-01,2025-05-01,Manufacturing,Small,South,Direct,False
+LN-1085,2026-09-30,Growth,Annual,626.59,213.0,2027-05-01,2025-05-01,Distribution,Mid-market,South,Self-serve,False
+LN-1086,2026-09-30,Scale,Annual,960.63,213.0,2027-05-01,2025-05-01,Technology,Mid-market,Central,Referral,False
+LN-1088,2026-09-30,Core,Annual,217.88,213.0,2027-05-01,2025-05-01,Field services,Small,Central,Referral,False
+LN-1090,2026-09-30,Growth,Annual,537.37,213.0,2027-05-01,2025-05-01,Field services,Mid-market,Central,Referral,False
+LN-1092,2026-09-30,Core,Annual,226.41,213.0,2027-05-01,2025-05-01,Manufacturing,Small,West,Direct,False
+LN-1094,2026-09-30,Growth,Annual,656.97,213.0,2027-05-01,2025-05-01,Business services,Upper SMB,West,Self-serve,False
+LN-1095,2026-09-30,Growth,Annual,550.21,213.0,2027-05-01,2025-05-01,Business services,Small,South,Direct,False
+LN-1096,2026-09-30,Scale,Annual,1188.47,213.0,2027-05-01,2025-05-01,Technology,Upper SMB,South,Referral,False
+LN-1099,2026-09-30,Core,Annual,272.29,213.0,2027-05-01,2025-05-01,Field services,Small,Central,Self-serve,False
+LN-1101,2026-09-30,Scale,Annual,1174.92,213.0,2027-05-01,2025-05-01,Business services,Upper SMB,Central,Referral,False
+LN-1103,2026-09-30,Growth,Annual,467.28,213.0,2027-05-01,2025-05-01,Technology,Small,Northeast,Referral,False
+LN-1104,2026-09-30,Core,Annual,286.42,213.0,2027-05-01,2025-05-01,Manufacturing,Mid-market,Northeast,Direct,False
+LN-1105,2026-09-30,Growth,Annual,535.5,213.0,2027-05-01,2025-05-01,Technology,Mid-market,South,Self-serve,False
+LN-1107,2026-09-30,Core,Annual,211.11,213.0,2027-05-01,2025-05-01,Technology,Small,Central,Self-serve,False
+LN-1110,2026-09-30,Core,Monthly,334.96,,,2025-05-01,Business services,Mid-market,Northeast,Self-serve,True
+LN-1215,2026-09-30,Growth,Monthly,527.45,,,2025-08-01,Business services,Small,West,Self-serve,True
+LN-1233,2026-09-30,Growth,Monthly,499.09,,,2025-08-01,Business services,Small,West,Direct,True
+LN-1311,2026-09-30,Core,Monthly,265.24,,,2025-11-01,Business services,Mid-market,South,Self-serve,True
+LN-1319,2026-09-30,Scale,Monthly,1097.96,,,2025-11-01,Business services,Mid-market,Northeast,Direct,True
+LN-1512,2026-09-30,Growth,Annual,516.68,213.0,2027-05-01,2026-05-01,Distribution,Mid-market,Central,Self-serve,False
+LN-1513,2026-09-30,Scale,Annual,888.43,213.0,2027-05-01,2026-05-01,Distribution,Mid-market,West,Self-serve,False
+LN-1514,2026-09-30,Scale,Annual,1145.99,213.0,2027-05-01,2026-05-01,Manufacturing,Upper SMB,Central,Partner,False
+LN-1515,2026-09-30,Core,Annual,211.11,213.0,2027-05-01,2026-05-01,Business services,Small,Northeast,Referral,False
+LN-1516,2026-09-30,Growth,Annual,485.72,213.0,2027-05-01,2026-05-01,Distribution,Mid-market,Central,Partner,False
+LN-1517,2026-09-30,Growth,Monthly,587.9,,,2026-05-01,Business services,Mid-market,West,Self-serve,True
+LN-1518,2026-09-30,Core,Monthly,243.89,,,2026-05-01,Business services,Small,South,Direct,True
+LN-1519,2026-09-30,Core,Monthly,225.19,,,2026-05-01,Field services,Small,West,Partner,True
+LN-1520,2026-09-30,Growth,Annual,522.05,213.0,2027-05-01,2026-05-01,Business services,Mid-market,West,Direct,False
+LN-1521,2026-09-30,Core,Annual,198.9,213.0,2027-05-01,2026-05-01,Technology,Small,Central,Partner,False
+LN-1522,2026-09-30,Growth,Monthly,655.33,,,2026-05-01,Distribution,Mid-market,West,Self-serve,True
+LN-1523,2026-09-30,Core,Monthly,232.62,,,2026-05-01,Technology,Small,Central,Self-serve,True
+LN-1524,2026-09-30,Growth,Annual,484.89,213.0,2027-05-01,2026-05-01,Distribution,Mid-market,South,Self-serve,False
+LN-1525,2026-09-30,Core,Annual,281.27,213.0,2027-05-01,2026-05-01,Manufacturing,Mid-market,South,Direct,False
+LN-1527,2026-09-30,Core,Monthly,248.59,,,2026-05-01,Manufacturing,Small,South,Partner,True
+LN-1528,2026-09-30,Core,Annual,245.53,213.0,2027-05-01,2026-05-01,Field services,Mid-market,Central,Referral,False
+LN-1529,2026-09-30,Growth,Annual,604.31,213.0,2027-05-01,2026-05-01,Manufacturing,Mid-market,West,Partner,False
+LN-1530,2026-09-30,Core,Monthly,302.57,,,2026-05-01,Technology,Small,South,Referral,True
+LN-1531,2026-09-30,Growth,Annual,582.79,213.0,2027-05-01,2026-05-01,Business services,Mid-market,Central,Direct,False
+LN-1532,2026-09-30,Growth,Monthly,601.75,,,2026-05-01,Distribution,Small,West,Referral,True
+LN-1533,2026-09-30,Growth,Annual,466.75,213.0,2027-05-01,2026-05-01,Field services,Small,West,Self-serve,False
+LN-1534,2026-09-30,Growth,Annual,585.83,213.0,2027-05-01,2026-05-01,Business services,Mid-market,Central,Self-serve,False
+LN-1535,2026-09-30,Core,Annual,224.06,213.0,2027-05-01,2026-05-01,Field services,Small,Central,Partner,False
+LN-1536,2026-09-30,Growth,Monthly,641.74,,,2026-05-01,Distribution,Mid-market,Northeast,Partner,True
+LN-1537,2026-09-30,Core,Monthly,233.34,,,2026-05-01,Business services,Small,Central,Direct,True
+LN-1539,2026-09-30,Core,Monthly,252.18,,,2026-05-01,Business services,Small,Central,Partner,True
+LN-1540,2026-09-30,Core,Monthly,231.42,,,2026-05-01,Business services,Small,West,Self-serve,True
+LN-1541,2026-09-30,Scale,Monthly,1404.17,,,2026-05-01,Distribution,Upper SMB,Central,Partner,True
+LN-1542,2026-09-30,Growth,Monthly,567.72,,,2026-05-01,Business services,Mid-market,Northeast,Direct,True
+LN-1543,2026-09-30,Growth,Annual,537.43,213.0,2027-05-01,2026-05-01,Technology,Small,South,Referral,False
+LN-1544,2026-09-30,Growth,Annual,531.27,213.0,2027-05-01,2026-05-01,Manufacturing,Mid-market,Northeast,Partner,False
+LN-1545,2026-09-30,Growth,Annual,457.03,213.0,2027-05-01,2026-05-01,Business services,Mid-market,Northeast,Direct,False
+LN-1547,2026-09-30,Core,Annual,277.11,213.0,2027-05-01,2026-05-01,Business services,Small,West,Referral,False
+LN-1548,2026-09-30,Core,Monthly,270.05,,,2026-05-01,Business services,Small,South,Partner,True
+LN-1549,2026-09-30,Scale,Annual,1195.67,213.0,2027-05-01,2026-05-01,Manufacturing,Upper SMB,West,Direct,False
+LN-1550,2026-09-30,Scale,Monthly,1223.19,,,2026-05-01,Technology,Upper SMB,West,Self-serve,True
+LN-0446,2026-09-30,Growth,Monthly,680.25,,,2023-03-01,Technology,Mid-market,West,Referral,True
+LN-0452,2026-09-30,Core,Monthly,291.68,,,2023-03-01,Business services,Mid-market,South,Direct,True
+LN-0503,2026-09-30,Core,Annual,229.58,244.0,2027-06-01,2023-06-01,Manufacturing,Small,Northeast,Direct,False
+LN-0505,2026-09-30,Growth,Annual,441.83,244.0,2027-06-01,2023-06-01,Field services,Small,South,Direct,False
+LN-0513,2026-09-30,Growth,Annual,668.37,244.0,2027-06-01,2023-06-01,Field services,Upper SMB,South,Direct,False
+LN-0515,2026-09-30,Core,Annual,234.09,244.0,2027-06-01,2023-06-01,Field services,Mid-market,West,Self-serve,False
+LN-0516,2026-09-30,Scale,Annual,1219.17,244.0,2027-06-01,2023-06-01,Business services,Upper SMB,Central,Partner,False
+LN-0517,2026-09-30,Core,Annual,221.94,244.0,2027-06-01,2023-06-01,Manufacturing,Small,Northeast,Direct,False
+LN-0563,2026-09-30,Growth,Monthly,611.69,,,2023-09-01,Field services,Small,Northeast,Self-serve,True
+LN-0639,2026-09-30,Scale,Monthly,964.29,,,2023-12-01,Business services,Small,Northeast,Self-serve,True
+LN-0778,2026-09-30,Growth,Monthly,487.46,,,2024-06-01,Field services,Small,South,Self-serve,True
+LN-0785,2026-09-30,Growth,Annual,463.82,244.0,2027-06-01,2024-06-01,Technology,Mid-market,Central,Direct,False
+LN-0788,2026-09-30,Core,Annual,246.74,244.0,2027-06-01,2024-06-01,Manufacturing,Small,South,Direct,False
+LN-0789,2026-09-30,Growth,Annual,429.32,244.0,2027-06-01,2024-06-01,Business services,Small,South,Self-serve,False
+LN-0793,2026-09-30,Core,Annual,225.24,244.0,2027-06-01,2024-06-01,Business services,Small,Northeast,Self-serve,False
+LN-0794,2026-09-30,Core,Annual,296.97,244.0,2027-06-01,2024-06-01,Business services,Mid-market,South,Direct,False
+LN-0799,2026-09-30,Core,Annual,202.86,244.0,2027-06-01,2024-06-01,Distribution,Small,Northeast,Self-serve,False
+LN-0800,2026-09-30,Scale,Annual,1271.39,244.0,2027-06-01,2024-06-01,Field services,Upper SMB,Northeast,Referral,False
+LN-0804,2026-09-30,Growth,Annual,596.04,244.0,2027-06-01,2024-06-01,Business services,Mid-market,West,Partner,False
+LN-0805,2026-09-30,Core,Annual,303.16,244.0,2027-06-01,2024-06-01,Manufacturing,Mid-market,West,Direct,False
+LN-0863,2026-09-30,Core,Monthly,251.85,,,2024-09-01,Business services,Mid-market,South,Direct,True
+LN-0948,2026-09-30,Scale,Monthly,889.44,,,2024-12-01,Manufacturing,Small,Central,Referral,True
+LN-0952,2026-09-30,Growth,Monthly,532.71,,,2024-12-01,Manufacturing,Small,Central,Self-serve,True
+LN-0957,2026-09-30,Growth,Monthly,623.8,,,2024-12-01,Business services,Mid-market,Central,Referral,True
+LN-0961,2026-09-30,Core,Monthly,253.14,,,2024-12-01,Manufacturing,Small,South,Direct,True
+LN-1024,2026-09-30,Scale,Monthly,1379.81,,,2025-03-01,Manufacturing,Upper SMB,South,Partner,True
+LN-1114,2026-09-30,Scale,Annual,1244.05,244.0,2027-06-01,2025-06-01,Distribution,Upper SMB,Northeast,Direct,False
+LN-1115,2026-09-30,Core,Annual,248.3,244.0,2027-06-01,2025-06-01,Manufacturing,Small,Central,Partner,False
+LN-1116,2026-09-30,Core,Annual,207.86,244.0,2027-06-01,2025-06-01,Technology,Small,Northeast,Referral,False
+LN-1117,2026-09-30,Core,Annual,197.46,244.0,2027-06-01,2025-06-01,Technology,Small,Central,Partner,False
+LN-1118,2026-09-30,Growth,Annual,540.92,244.0,2027-06-01,2025-06-01,Business services,Mid-market,West,Referral,False
+LN-1119,2026-09-30,Scale,Annual,963.23,244.0,2027-06-01,2025-06-01,Business services,Upper SMB,West,Partner,False
+LN-1121,2026-09-30,Core,Annual,254.61,244.0,2027-06-01,2025-06-01,Technology,Small,West,Self-serve,False
+LN-1123,2026-09-30,Growth,Annual,604.94,244.0,2027-06-01,2025-06-01,Field services,Mid-market,West,Referral,False
+LN-1128,2026-09-30,Scale,Annual,1116.94,244.0,2027-06-01,2025-06-01,Manufacturing,Mid-market,Central,Direct,False
+LN-1129,2026-09-30,Core,Annual,228.91,244.0,2027-06-01,2025-06-01,Distribution,Small,South,Direct,False
+LN-1130,2026-09-30,Growth,Annual,498.24,244.0,2027-06-01,2025-06-01,Manufacturing,Small,West,Direct,False
+LN-1131,2026-09-30,Core,Annual,198.31,244.0,2027-06-01,2025-06-01,Manufacturing,Small,South,Referral,False
+LN-1132,2026-09-30,Scale,Annual,1004.66,244.0,2027-06-01,2025-06-01,Manufacturing,Upper SMB,West,Self-serve,False
+LN-1133,2026-09-30,Core,Annual,244.38,244.0,2027-06-01,2025-06-01,Technology,Mid-market,Northeast,Referral,False
+LN-1134,2026-09-30,Core,Annual,240.44,244.0,2027-06-01,2025-06-01,Field services,Small,Central,Partner,False
+LN-1137,2026-09-30,Growth,Monthly,530.94,,,2025-06-01,Manufacturing,Mid-market,Central,Direct,True
+LN-1138,2026-09-30,Scale,Annual,1307.85,244.0,2027-06-01,2025-06-01,Business services,Upper SMB,Central,Partner,False
+LN-1140,2026-09-30,Core,Annual,241.62,244.0,2027-06-01,2025-06-01,Manufacturing,Small,West,Referral,False
+LN-1143,2026-09-30,Growth,Annual,598.13,244.0,2027-06-01,2025-06-01,Business services,Mid-market,Central,Referral,False
+LN-1144,2026-09-30,Core,Annual,251.41,244.0,2027-06-01,2025-06-01,Manufacturing,Small,West,Referral,False
+LN-1147,2026-09-30,Growth,Annual,513.5,244.0,2027-06-01,2025-06-01,Field services,Mid-market,South,Referral,False
+LN-1157,2026-09-30,Core,Annual,243.82,244.0,2027-06-01,2025-06-01,Field services,Small,West,Referral,False
+LN-1158,2026-09-30,Core,Annual,203.99,244.0,2027-06-01,2025-06-01,Technology,Small,South,Referral,False
+LN-1161,2026-09-30,Scale,Annual,1257.85,244.0,2027-06-01,2025-06-01,Technology,Upper SMB,South,Direct,False
+LN-1162,2026-09-30,Growth,Annual,504.53,244.0,2027-06-01,2025-06-01,Technology,Small,Northeast,Partner,False
+LN-1243,2026-09-30,Growth,Monthly,543.97,,,2025-09-01,Field services,Small,Central,Direct,True
+LN-1250,2026-09-30,Scale,Monthly,1056.03,,,2025-09-01,Field services,Small,Central,Self-serve,True
+LN-1453,2026-09-30,Core,Monthly,283.5,,,2026-03-01,Business services,Mid-market,South,Partner,True
+LN-1551,2026-09-30,Core,Monthly,254.16,,,2026-06-01,Manufacturing,Small,Central,Partner,True
+LN-1552,2026-09-30,Growth,Monthly,556.63,,,2026-06-01,Distribution,Small,West,Direct,True
+LN-1553,2026-09-30,Growth,Monthly,546.23,,,2026-06-01,Business services,Small,Central,Direct,True
+LN-1554,2026-09-30,Growth,Monthly,524.24,,,2026-06-01,Business services,Mid-market,Northeast,Self-serve,True
+LN-1555,2026-09-30,Growth,Annual,544.29,244.0,2027-06-01,2026-06-01,Manufacturing,Upper SMB,South,Direct,False
+LN-1556,2026-09-30,Growth,Annual,549.57,244.0,2027-06-01,2026-06-01,Business services,Mid-market,West,Direct,False
+LN-1557,2026-09-30,Core,Annual,287.46,244.0,2027-06-01,2026-06-01,Field services,Mid-market,West,Direct,False
+LN-1558,2026-09-30,Growth,Annual,569.85,244.0,2027-06-01,2026-06-01,Business services,Mid-market,Northeast,Referral,False
+LN-1559,2026-09-30,Core,Annual,220.74,244.0,2027-06-01,2026-06-01,Business services,Small,Northeast,Self-serve,False
+LN-1560,2026-09-30,Core,Annual,237.1,244.0,2027-06-01,2026-06-01,Technology,Small,Central,Referral,False
+LN-1561,2026-09-30,Core,Annual,254.43,244.0,2027-06-01,2026-06-01,Distribution,Small,Northeast,Direct,False
+LN-1562,2026-09-30,Core,Annual,255.98,244.0,2027-06-01,2026-06-01,Technology,Small,South,Direct,False
+LN-1563,2026-09-30,Growth,Monthly,554.57,,,2026-06-01,Business services,Mid-market,Central,Direct,True
+LN-1564,2026-09-30,Core,Monthly,236.24,,,2026-06-01,Field services,Small,Northeast,Referral,True
+LN-1565,2026-09-30,Core,Annual,229.86,244.0,2027-06-01,2026-06-01,Manufacturing,Small,Central,Direct,False
+LN-1566,2026-09-30,Scale,Annual,1059.46,244.0,2027-06-01,2026-06-01,Business services,Upper SMB,Central,Self-serve,False
+LN-1567,2026-09-30,Core,Monthly,263.08,,,2026-06-01,Business services,Small,Northeast,Self-serve,True
+LN-1568,2026-09-30,Core,Monthly,243.34,,,2026-06-01,Field services,Small,West,Direct,True
+LN-1569,2026-09-30,Growth,Monthly,573.74,,,2026-06-01,Technology,Mid-market,Central,Direct,True
+LN-1570,2026-09-30,Core,Annual,227.74,244.0,2027-06-01,2026-06-01,Field services,Small,South,Self-serve,False
+LN-1571,2026-09-30,Growth,Annual,519.34,244.0,2027-06-01,2026-06-01,Manufacturing,Mid-market,West,Partner,False
+LN-1572,2026-09-30,Growth,Monthly,544.87,,,2026-06-01,Business services,Mid-market,Central,Self-serve,True
+LN-1573,2026-09-30,Growth,Annual,621.85,244.0,2027-06-01,2026-06-01,Field services,Mid-market,Central,Direct,False
+LN-1575,2026-09-30,Core,Annual,260.6,244.0,2027-06-01,2026-06-01,Manufacturing,Small,South,Self-serve,False
+LN-1577,2026-09-30,Scale,Annual,1017.0,244.0,2027-06-01,2026-06-01,Distribution,Mid-market,Northeast,Partner,False
+LN-1578,2026-09-30,Core,Annual,260.16,244.0,2027-06-01,2026-06-01,Manufacturing,Small,West,Referral,False
+LN-1579,2026-09-30,Core,Monthly,271.04,,,2026-06-01,Field services,Small,West,Referral,True
+LN-1580,2026-09-30,Scale,Annual,1270.13,244.0,2027-06-01,2026-06-01,Field services,Upper SMB,Central,Self-serve,False
+LN-1581,2026-09-30,Core,Annual,225.1,244.0,2027-06-01,2026-06-01,Technology,Small,Northeast,Self-serve,False
+LN-1582,2026-09-30,Growth,Annual,477.18,244.0,2027-06-01,2026-06-01,Technology,Mid-market,West,Direct,False
+LN-1583,2026-09-30,Core,Annual,210.06,244.0,2027-06-01,2026-06-01,Business services,Small,Northeast,Direct,False
+LN-1584,2026-09-30,Growth,Annual,604.22,244.0,2027-06-01,2026-06-01,Manufacturing,Upper SMB,South,Self-serve,False
+LN-1586,2026-09-30,Core,Annual,228.26,244.0,2027-06-01,2026-06-01,Business services,Small,Northeast,Direct,False
+LN-0012,2026-09-30,Scale,Monthly,1070.99,,,2023-01-01,Field services,Small,West,Direct,True
+LN-0038,2026-09-30,Core,Monthly,229.97,,,2023-01-01,Business services,Small,Central,Referral,True
+LN-0093,2026-09-30,Growth,Monthly,561.47,,,2023-01-01,Business services,Small,Central,Self-serve,True
+LN-0158,2026-09-30,Growth,Monthly,454.07,,,2023-01-01,Manufacturing,Small,South,Direct,True
+LN-0175,2026-09-30,Growth,Monthly,618.82,,,2023-01-01,Manufacturing,Mid-market,Northeast,Referral,True
+LN-0276,2026-09-30,Growth,Monthly,557.81,,,2023-01-01,Technology,Mid-market,Central,Self-serve,True
+LN-0519,2026-09-30,Growth,Annual,527.19,274.0,2027-07-01,2023-07-01,Distribution,Small,West,Self-serve,False
+LN-0523,2026-09-30,Growth,Annual,557.28,274.0,2027-07-01,2023-07-01,Business services,Mid-market,Central,Referral,False
+LN-0524,2026-09-30,Core,Annual,209.15,274.0,2027-07-01,2023-07-01,Business services,Small,Central,Partner,False
+LN-0525,2026-09-30,Core,Annual,274.92,274.0,2027-07-01,2023-07-01,Manufacturing,Small,South,Direct,False
+LN-0534,2026-09-30,Core,Annual,263.7,274.0,2027-07-01,2023-07-01,Distribution,Mid-market,South,Partner,False
+LN-0535,2026-09-30,Growth,Annual,446.9,274.0,2027-07-01,2023-07-01,Field services,Mid-market,Northeast,Referral,False
+LN-0536,2026-09-30,Growth,Annual,507.51,274.0,2027-07-01,2023-07-01,Distribution,Small,West,Self-serve,False
+LN-0808,2026-09-30,Scale,Annual,1067.32,274.0,2027-07-01,2024-07-01,Field services,Upper SMB,South,Referral,False
+LN-0810,2026-09-30,Core,Annual,272.89,274.0,2027-07-01,2024-07-01,Manufacturing,Small,West,Self-serve,False
+LN-0813,2026-09-30,Growth,Annual,534.86,274.0,2027-07-01,2024-07-01,Field services,Mid-market,Northeast,Self-serve,False
+LN-0815,2026-09-30,Growth,Monthly,503.9,,,2024-07-01,Manufacturing,Mid-market,West,Direct,True
+LN-0816,2026-09-30,Scale,Annual,1021.62,274.0,2027-07-01,2024-07-01,Distribution,Upper SMB,Northeast,Direct,False
+LN-0820,2026-09-30,Scale,Monthly,941.12,,,2024-07-01,Field services,Small,West,Referral,True
+LN-0824,2026-09-30,Growth,Annual,452.03,274.0,2027-07-01,2024-07-01,Field services,Small,West,Self-serve,False
+LN-0975,2026-09-30,Growth,Monthly,592.39,,,2025-01-01,Business services,Mid-market,Northeast,Referral,True
+LN-0980,2026-09-30,Growth,Monthly,616.8,,,2025-01-01,Technology,Mid-market,Central,Direct,True
+LN-0984,2026-09-30,Scale,Monthly,986.07,,,2025-01-01,Technology,Mid-market,West,Self-serve,True
+LN-0985,2026-09-30,Growth,Monthly,522.25,,,2025-01-01,Manufacturing,Small,South,Partner,True
+LN-0988,2026-09-30,Scale,Monthly,970.78,,,2025-01-01,Manufacturing,Small,South,Direct,True
+LN-1165,2026-09-30,Core,Annual,239.14,274.0,2027-07-01,2025-07-01,Field services,Small,West,Direct,False
+LN-1166,2026-09-30,Growth,Annual,516.84,274.0,2027-07-01,2025-07-01,Business services,Mid-market,South,Referral,False
+LN-1169,2026-09-30,Scale,Monthly,916.87,,,2025-07-01,Manufacturing,Small,West,Self-serve,True
+LN-1171,2026-09-30,Scale,Monthly,1004.66,,,2025-07-01,Technology,Mid-market,South,Self-serve,True
+LN-1172,2026-09-30,Scale,Monthly,1188.31,,,2025-07-01,Business services,Mid-market,Central,Direct,True
+LN-1174,2026-09-30,Growth,Monthly,502.19,,,2025-07-01,Technology,Small,South,Referral,True
+LN-1175,2026-09-30,Growth,Annual,533.16,274.0,2027-07-01,2025-07-01,Manufacturing,Mid-market,South,Self-serve,False
+LN-1177,2026-09-30,Core,Annual,242.78,274.0,2027-07-01,2025-07-01,Business services,Small,West,Self-serve,False
+LN-1180,2026-09-30,Core,Annual,284.35,274.0,2027-07-01,2025-07-01,Business services,Mid-market,Central,Referral,False
+LN-1182,2026-09-30,Growth,Annual,602.94,274.0,2027-07-01,2025-07-01,Technology,Mid-market,Northeast,Direct,False
+LN-1185,2026-09-30,Growth,Annual,465.33,274.0,2027-07-01,2025-07-01,Distribution,Small,Central,Partner,False
+LN-1186,2026-09-30,Growth,Annual,443.33,274.0,2027-07-01,2025-07-01,Manufacturing,Small,Central,Self-serve,False
+LN-1192,2026-09-30,Growth,Monthly,591.2,,,2025-07-01,Business services,Small,Northeast,Self-serve,True
+LN-1196,2026-09-30,Core,Monthly,240.82,,,2025-07-01,Technology,Small,Northeast,Direct,True
+LN-1197,2026-09-30,Scale,Annual,1267.77,274.0,2027-07-01,2025-07-01,Distribution,Upper SMB,South,Referral,False
+LN-1199,2026-09-30,Growth,Monthly,693.81,,,2025-07-01,Technology,Mid-market,South,Direct,True
+LN-1200,2026-09-30,Growth,Annual,471.81,274.0,2027-07-01,2025-07-01,Business services,Mid-market,Northeast,Direct,False
+LN-1202,2026-09-30,Growth,Annual,515.95,274.0,2027-07-01,2025-07-01,Manufacturing,Mid-market,Central,Self-serve,False
+LN-1280,2026-09-30,Scale,Monthly,1050.42,,,2025-10-01,Business services,Mid-market,Northeast,Referral,True
+LN-1281,2026-09-30,Scale,Monthly,1125.66,,,2025-10-01,Business services,Mid-market,Northeast,Direct,True
+LN-1378,2026-09-30,Scale,Monthly,1214.45,,,2026-01-01,Field services,Mid-market,Northeast,Self-serve,True
+LN-1488,2026-09-30,Growth,Monthly,479.36,,,2026-04-01,Technology,Small,West,Referral,True
+LN-1494,2026-09-30,Scale,Monthly,1097.02,,,2026-04-01,Business services,Mid-market,South,Direct,True
+LN-1510,2026-09-30,Core,Monthly,322.96,,,2026-04-01,Distribution,Mid-market,West,Direct,True
+LN-1587,2026-09-30,Growth,Annual,563.48,274.0,2027-07-01,2026-07-01,Business services,Mid-market,Central,Partner,False
+LN-1588,2026-09-30,Core,Monthly,222.42,,,2026-07-01,Distribution,Small,West,Partner,True
+LN-1589,2026-09-30,Growth,Monthly,629.91,,,2026-07-01,Manufacturing,Mid-market,West,Referral,True
+LN-1590,2026-09-30,Growth,Monthly,583.31,,,2026-07-01,Manufacturing,Small,West,Self-serve,True
+LN-1591,2026-09-30,Growth,Annual,412.19,274.0,2027-07-01,2026-07-01,Technology,Small,Central,Referral,False
+LN-1592,2026-09-30,Core,Monthly,291.66,,,2026-07-01,Field services,Small,South,Partner,True
+LN-1593,2026-09-30,Core,Annual,253.08,274.0,2027-07-01,2026-07-01,Distribution,Small,Central,Self-serve,False
+LN-1594,2026-09-30,Growth,Annual,495.95,274.0,2027-07-01,2026-07-01,Manufacturing,Mid-market,Northeast,Direct,False
+LN-1595,2026-09-30,Core,Monthly,332.12,,,2026-07-01,Technology,Mid-market,West,Partner,True
+LN-1596,2026-09-30,Core,Monthly,302.55,,,2026-07-01,Business services,Small,West,Direct,True
+LN-1597,2026-09-30,Core,Monthly,243.44,,,2026-07-01,Technology,Small,West,Self-serve,True
+LN-1598,2026-09-30,Scale,Annual,1000.85,274.0,2027-07-01,2026-07-01,Field services,Upper SMB,South,Self-serve,False
+LN-1599,2026-09-30,Scale,Annual,1042.12,274.0,2027-07-01,2026-07-01,Distribution,Mid-market,Northeast,Self-serve,False
+LN-1600,2026-09-30,Growth,Annual,579.7,274.0,2027-07-01,2026-07-01,Distribution,Mid-market,Northeast,Referral,False
+LN-1601,2026-09-30,Growth,Monthly,623.01,,,2026-07-01,Field services,Mid-market,West,Self-serve,True
+LN-1602,2026-09-30,Core,Annual,248.75,274.0,2027-07-01,2026-07-01,Distribution,Small,Central,Partner,False
+LN-1603,2026-09-30,Core,Annual,219.73,274.0,2027-07-01,2026-07-01,Manufacturing,Small,Central,Self-serve,False
+LN-1604,2026-09-30,Growth,Monthly,576.51,,,2026-07-01,Field services,Mid-market,Central,Referral,True
+LN-1605,2026-09-30,Scale,Monthly,1411.03,,,2026-07-01,Business services,Upper SMB,West,Referral,True
+LN-1606,2026-09-30,Scale,Monthly,1316.72,,,2026-07-01,Manufacturing,Upper SMB,West,Direct,True
+LN-1607,2026-09-30,Growth,Monthly,541.23,,,2026-07-01,Manufacturing,Small,South,Self-serve,True
+LN-1608,2026-09-30,Growth,Monthly,676.86,,,2026-07-01,Distribution,Mid-market,Central,Direct,True
+LN-1609,2026-09-30,Core,Monthly,252.93,,,2026-07-01,Field services,Small,South,Referral,True
+LN-1610,2026-09-30,Scale,Annual,1091.8,274.0,2027-07-01,2026-07-01,Business services,Mid-market,Central,Direct,False
+LN-1611,2026-09-30,Scale,Annual,1023.41,274.0,2027-07-01,2026-07-01,Technology,Upper SMB,West,Direct,False
+LN-1612,2026-09-30,Growth,Monthly,493.51,,,2026-07-01,Business services,Mid-market,Central,Referral,True
+LN-1613,2026-09-30,Core,Annual,260.41,274.0,2027-07-01,2026-07-01,Business services,Small,South,Self-serve,False
+LN-1614,2026-09-30,Growth,Monthly,606.72,,,2026-07-01,Business services,Mid-market,South,Referral,True
+LN-1615,2026-09-30,Core,Monthly,259.97,,,2026-07-01,Business services,Small,Central,Direct,True
+LN-1616,2026-09-30,Growth,Annual,581.08,274.0,2027-07-01,2026-07-01,Distribution,Upper SMB,South,Partner,False
+LN-1617,2026-09-30,Core,Annual,244.42,274.0,2027-07-01,2026-07-01,Business services,Small,South,Direct,False
+LN-1618,2026-09-30,Growth,Monthly,631.83,,,2026-07-01,Business services,Upper SMB,South,Partner,True
+LN-1619,2026-09-30,Growth,Annual,637.64,274.0,2027-07-01,2026-07-01,Business services,Upper SMB,South,Self-serve,False
+LN-1620,2026-09-30,Scale,Monthly,1088.67,,,2026-07-01,Distribution,Upper SMB,South,Referral,True
+LN-1621,2026-09-30,Scale,Monthly,1368.62,,,2026-07-01,Technology,Upper SMB,South,Partner,True
+LN-1622,2026-09-30,Core,Monthly,296.2,,,2026-07-01,Business services,Small,West,Referral,True
+LN-1623,2026-09-30,Growth,Annual,461.04,274.0,2027-07-01,2026-07-01,Field services,Mid-market,South,Partner,False
+LN-1624,2026-09-30,Core,Monthly,223.86,,,2026-07-01,Technology,Small,South,Self-serve,True
+LN-1625,2026-09-30,Core,Annual,216.93,274.0,2027-07-01,2026-07-01,Manufacturing,Small,West,Partner,False
+LN-1626,2026-09-30,Growth,Annual,527.32,274.0,2027-07-01,2026-07-01,Business services,Mid-market,South,Direct,False
+LN-1627,2026-09-30,Scale,Annual,1096.28,274.0,2027-07-01,2026-07-01,Technology,Mid-market,Northeast,Partner,False
+LN-0540,2026-09-30,Growth,Annual,444.01,305.0,2027-08-01,2023-08-01,Business services,Mid-market,Central,Direct,False
+LN-0542,2026-09-30,Core,Annual,240.86,305.0,2027-08-01,2023-08-01,Business services,Small,Northeast,Direct,False
+LN-0543,2026-09-30,Scale,Annual,1238.52,305.0,2027-08-01,2023-08-01,Distribution,Upper SMB,South,Partner,False
+LN-0544,2026-09-30,Scale,Annual,799.93,305.0,2027-08-01,2023-08-01,Manufacturing,Small,Central,Partner,False
+LN-0549,2026-09-30,Growth,Annual,542.11,305.0,2027-08-01,2023-08-01,Distribution,Small,Northeast,Partner,False
+LN-0552,2026-09-30,Growth,Annual,488.57,305.0,2027-08-01,2023-08-01,Technology,Mid-market,Northeast,Referral,False
+LN-0556,2026-09-30,Growth,Annual,483.85,305.0,2027-08-01,2023-08-01,Technology,Mid-market,Northeast,Direct,False
+LN-0559,2026-09-30,Growth,Annual,526.07,305.0,2027-08-01,2023-08-01,Business services,Small,Northeast,Self-serve,False
+LN-0626,2026-09-30,Scale,Monthly,1053.66,,,2023-11-01,Distribution,Mid-market,South,Self-serve,True
+LN-0830,2026-09-30,Core,Annual,212.98,305.0,2027-08-01,2024-08-01,Field services,Small,South,Direct,False
+LN-0831,2026-09-30,Scale,Annual,1030.95,305.0,2027-08-01,2024-08-01,Business services,Upper SMB,South,Referral,False
+LN-0834,2026-09-30,Core,Annual,252.02,305.0,2027-08-01,2024-08-01,Manufacturing,Small,Northeast,Self-serve,False
+LN-0836,2026-09-30,Growth,Annual,559.13,305.0,2027-08-01,2024-08-01,Field services,Small,South,Direct,False
+LN-0838,2026-09-30,Scale,Annual,1077.7,305.0,2027-08-01,2024-08-01,Technology,Mid-market,West,Direct,False
+LN-0840,2026-09-30,Core,Annual,224.16,305.0,2027-08-01,2024-08-01,Manufacturing,Small,South,Referral,False
+LN-0844,2026-09-30,Growth,Annual,503.3,305.0,2027-08-01,2024-08-01,Field services,Small,Northeast,Referral,False
+LN-0845,2026-09-30,Core,Annual,243.15,305.0,2027-08-01,2024-08-01,Technology,Small,West,Partner,False
+LN-0849,2026-09-30,Core,Annual,268.72,305.0,2027-08-01,2024-08-01,Business services,Mid-market,West,Partner,False
+LN-0850,2026-09-30,Growth,Annual,568.76,305.0,2027-08-01,2024-08-01,Distribution,Small,Central,Partner,False
+LN-0854,2026-09-30,Scale,Annual,1150.3,305.0,2027-08-01,2024-08-01,Business services,Mid-market,Northeast,Self-serve,False
+LN-0855,2026-09-30,Scale,Annual,1294.68,305.0,2027-08-01,2024-08-01,Distribution,Upper SMB,Central,Self-serve,False
+LN-0916,2026-09-30,Core,Monthly,333.87,,,2024-11-01,Distribution,Mid-market,West,Referral,True
+LN-0926,2026-09-30,Growth,Monthly,507.57,,,2024-11-01,Manufacturing,Small,Northeast,Partner,True
+LN-1084,2026-09-30,Scale,Monthly,961.39,,,2025-05-01,Business services,Small,Central,Direct,True
+LN-1205,2026-09-30,Core,Annual,279.36,305.0,2027-08-01,2025-08-01,Business services,Mid-market,Central,Self-serve,False
+LN-1206,2026-09-30,Core,Annual,261.56,305.0,2027-08-01,2025-08-01,Technology,Small,Central,Self-serve,False
+LN-1207,2026-09-30,Scale,Annual,1010.29,305.0,2027-08-01,2025-08-01,Technology,Upper SMB,West,Self-serve,False
+LN-1208,2026-09-30,Growth,Annual,465.94,305.0,2027-08-01,2025-08-01,Field services,Small,West,Self-serve,False
+LN-1209,2026-09-30,Core,Annual,263.62,305.0,2027-08-01,2025-08-01,Business services,Mid-market,South,Direct,False
+LN-1210,2026-09-30,Core,Annual,254.27,305.0,2027-08-01,2025-08-01,Business services,Mid-market,South,Self-serve,False
+LN-1211,2026-09-30,Growth,Annual,641.84,305.0,2027-08-01,2025-08-01,Business services,Upper SMB,West,Self-serve,False
+LN-1212,2026-09-30,Scale,Annual,1070.82,305.0,2027-08-01,2025-08-01,Business services,Upper SMB,Central,Partner,False
+LN-1213,2026-09-30,Core,Monthly,232.66,,,2025-08-01,Field services,Small,Northeast,Direct,True
+LN-1214,2026-09-30,Scale,Annual,887.16,305.0,2027-08-01,2025-08-01,Distribution,Mid-market,South,Direct,False
+LN-1218,2026-09-30,Scale,Annual,1065.44,305.0,2027-08-01,2025-08-01,Technology,Upper SMB,West,Self-serve,False
+LN-1220,2026-09-30,Growth,Annual,439.18,305.0,2027-08-01,2025-08-01,Business services,Small,South,Partner,False
+LN-1221,2026-09-30,Scale,Annual,1059.85,305.0,2027-08-01,2025-08-01,Field services,Upper SMB,West,Referral,False
+LN-1224,2026-09-30,Core,Annual,234.75,305.0,2027-08-01,2025-08-01,Technology,Small,South,Direct,False
+LN-1226,2026-09-30,Growth,Monthly,470.24,,,2025-08-01,Manufacturing,Small,Northeast,Direct,True
+LN-1228,2026-09-30,Growth,Annual,557.67,305.0,2027-08-01,2025-08-01,Distribution,Mid-market,Central,Direct,False
+LN-1230,2026-09-30,Scale,Annual,1035.64,305.0,2027-08-01,2025-08-01,Field services,Upper SMB,South,Partner,False
+LN-1231,2026-09-30,Growth,Annual,553.54,305.0,2027-08-01,2025-08-01,Technology,Mid-market,South,Direct,False
+LN-1232,2026-09-30,Core,Annual,304.54,305.0,2027-08-01,2025-08-01,Manufacturing,Mid-market,South,Direct,False
+LN-1296,2026-09-30,Growth,Monthly,460.16,,,2025-11-01,Field services,Small,South,Self-serve,True
+LN-1400,2026-09-30,Scale,Monthly,1133.06,,,2026-02-01,Business services,Mid-market,Central,Self-serve,True
+LN-1401,2026-09-30,Growth,Monthly,603.21,,,2026-02-01,Distribution,Small,West,Partner,True
+LN-1408,2026-09-30,Growth,Monthly,594.97,,,2026-02-01,Technology,Small,South,Self-serve,True
+LN-1414,2026-09-30,Core,Monthly,270.07,,,2026-02-01,Business services,Mid-market,West,Self-serve,True
+LN-1445,2026-09-30,Growth,Monthly,534.21,,,2026-02-01,Manufacturing,Small,South,Referral,True
+LN-1538,2026-09-30,Scale,Monthly,1060.32,,,2026-05-01,Technology,Mid-market,West,Direct,True
+LN-1546,2026-09-30,Scale,Monthly,1225.79,,,2026-05-01,Business services,Mid-market,South,Direct,True
+LN-1628,2026-09-30,Core,Monthly,304.06,,,2026-08-01,Field services,Small,South,Partner,True
+LN-1630,2026-09-30,Core,Monthly,266.57,,,2026-08-01,Distribution,Small,Central,Direct,True
+LN-1631,2026-09-30,Core,Annual,227.12,305.0,2027-08-01,2026-08-01,Distribution,Small,South,Referral,False
+LN-1632,2026-09-30,Growth,Monthly,632.71,,,2026-08-01,Business services,Mid-market,South,Self-serve,True
+LN-1633,2026-09-30,Core,Monthly,252.21,,,2026-08-01,Business services,Small,South,Direct,True
+LN-1634,2026-09-30,Growth,Monthly,594.27,,,2026-08-01,Technology,Mid-market,Central,Partner,True
+LN-1635,2026-09-30,Growth,Monthly,787.24,,,2026-08-01,Field services,Upper SMB,West,Partner,True
+LN-1636,2026-09-30,Growth,Annual,519.06,305.0,2027-08-01,2026-08-01,Field services,Mid-market,South,Direct,False
+LN-1637,2026-09-30,Growth,Annual,719.62,305.0,2027-08-01,2026-08-01,Field services,Upper SMB,West,Self-serve,False
+LN-1638,2026-09-30,Growth,Monthly,659.33,,,2026-08-01,Field services,Mid-market,South,Direct,True
+LN-1639,2026-09-30,Core,Monthly,247.3,,,2026-08-01,Business services,Small,Northeast,Self-serve,True
+LN-1640,2026-09-30,Growth,Annual,510.37,305.0,2027-08-01,2026-08-01,Manufacturing,Mid-market,Northeast,Self-serve,False
+LN-1641,2026-09-30,Growth,Annual,508.15,305.0,2027-08-01,2026-08-01,Field services,Mid-market,West,Self-serve,False
+LN-1642,2026-09-30,Scale,Annual,1185.58,305.0,2027-08-01,2026-08-01,Field services,Upper SMB,Northeast,Self-serve,False
+LN-1643,2026-09-30,Core,Annual,301.19,305.0,2027-08-01,2026-08-01,Technology,Mid-market,Central,Self-serve,False
+LN-1644,2026-09-30,Scale,Annual,1192.62,305.0,2027-08-01,2026-08-01,Manufacturing,Upper SMB,Central,Self-serve,False
+LN-1645,2026-09-30,Scale,Annual,1092.1,305.0,2027-08-01,2026-08-01,Business services,Upper SMB,Northeast,Self-serve,False
+LN-1646,2026-09-30,Core,Monthly,275.46,,,2026-08-01,Technology,Small,Central,Direct,True
+LN-1647,2026-09-30,Growth,Monthly,576.01,,,2026-08-01,Technology,Mid-market,Central,Partner,True
+LN-1648,2026-09-30,Growth,Annual,484.85,305.0,2027-08-01,2026-08-01,Manufacturing,Mid-market,Central,Referral,False
+LN-1649,2026-09-30,Growth,Monthly,508.85,,,2026-08-01,Technology,Mid-market,West,Referral,True
+LN-1650,2026-09-30,Scale,Annual,1256.49,305.0,2027-08-01,2026-08-01,Distribution,Upper SMB,West,Direct,False
+LN-1651,2026-09-30,Core,Annual,227.68,305.0,2027-08-01,2026-08-01,Manufacturing,Small,South,Partner,False
+LN-1652,2026-09-30,Core,Monthly,240.36,,,2026-08-01,Manufacturing,Small,Northeast,Self-serve,True
+LN-1653,2026-09-30,Scale,Annual,895.8,305.0,2027-08-01,2026-08-01,Business services,Mid-market,Central,Referral,False
+LN-1654,2026-09-30,Core,Monthly,266.61,,,2026-08-01,Distribution,Small,West,Direct,True
+LN-1655,2026-09-30,Core,Monthly,224.36,,,2026-08-01,Manufacturing,Small,South,Partner,True
+LN-1656,2026-09-30,Scale,Annual,1096.03,305.0,2027-08-01,2026-08-01,Technology,Mid-market,West,Referral,False
+LN-1657,2026-09-30,Core,Annual,227.49,305.0,2027-08-01,2026-08-01,Technology,Small,West,Referral,False
+LN-1658,2026-09-30,Growth,Annual,542.51,305.0,2027-08-01,2026-08-01,Distribution,Mid-market,Northeast,Direct,False
+LN-1659,2026-09-30,Growth,Monthly,534.54,,,2026-08-01,Distribution,Mid-market,Northeast,Direct,True
+LN-1660,2026-09-30,Growth,Monthly,543.25,,,2026-08-01,Technology,Mid-market,Northeast,Referral,True
+LN-1661,2026-09-30,Growth,Annual,566.39,305.0,2027-08-01,2026-08-01,Technology,Mid-market,South,Direct,False
+LN-1662,2026-09-30,Core,Annual,200.98,305.0,2027-08-01,2026-08-01,Distribution,Small,Northeast,Referral,False
+LN-1663,2026-09-30,Growth,Monthly,783.37,,,2026-08-01,Business services,Upper SMB,Northeast,Partner,True
+LN-1664,2026-09-30,Growth,Annual,471.41,305.0,2027-08-01,2026-08-01,Technology,Mid-market,South,Direct,False
+LN-1665,2026-09-30,Scale,Monthly,1244.9,,,2026-08-01,Manufacturing,Mid-market,Central,Self-serve,True
+LN-1666,2026-09-30,Growth,Annual,444.42,305.0,2027-08-01,2026-08-01,Business services,Small,Northeast,Partner,False
+LN-1667,2026-09-30,Core,Monthly,238.79,,,2026-08-01,Manufacturing,Small,Northeast,Self-serve,True
+LN-1668,2026-09-30,Core,Monthly,270.18,,,2026-08-01,Distribution,Small,South,Direct,True
+LN-1669,2026-09-30,Growth,Annual,460.31,305.0,2027-08-01,2026-08-01,Business services,Mid-market,Central,Partner,False
+LN-1670,2026-09-30,Core,Annual,223.23,305.0,2027-08-01,2026-08-01,Manufacturing,Small,South,Direct,False
+LN-1671,2026-09-30,Core,Annual,221.33,305.0,2027-08-01,2026-08-01,Technology,Small,Northeast,Direct,False
+LN-0564,2026-09-30,Core,Annual,220.04,336.0,2027-09-01,2023-09-01,Field services,Small,South,Self-serve,False
+LN-0572,2026-09-30,Core,Annual,240.56,336.0,2027-09-01,2023-09-01,Manufacturing,Mid-market,Central,Self-serve,False
+LN-0573,2026-09-30,Core,Annual,228.11,336.0,2027-09-01,2023-09-01,Field services,Small,South,Self-serve,False
+LN-0722,2026-09-30,Scale,Monthly,1029.24,,,2024-03-01,Distribution,Small,West,Partner,True
+LN-0858,2026-09-30,Growth,Annual,463.54,336.0,2027-09-01,2024-09-01,Technology,Small,West,Direct,False
+LN-0859,2026-09-30,Scale,Annual,1184.55,336.0,2027-09-01,2024-09-01,Distribution,Upper SMB,West,Self-serve,False
+LN-0862,2026-09-30,Core,Annual,237.0,336.0,2027-09-01,2024-09-01,Field services,Small,Northeast,Self-serve,False
+LN-0864,2026-09-30,Growth,Annual,468.42,336.0,2027-09-01,2024-09-01,Technology,Mid-market,West,Self-serve,False
+LN-0866,2026-09-30,Growth,Annual,598.03,336.0,2027-09-01,2024-09-01,Technology,Mid-market,West,Self-serve,False
+LN-0870,2026-09-30,Growth,Annual,567.42,336.0,2027-09-01,2024-09-01,Technology,Mid-market,West,Direct,False
+LN-0874,2026-09-30,Growth,Annual,577.13,336.0,2027-09-01,2024-09-01,Distribution,Upper SMB,Northeast,Partner,False
+LN-0875,2026-09-30,Core,Annual,315.46,336.0,2027-09-01,2024-09-01,Field services,Mid-market,Northeast,Direct,False
+LN-0877,2026-09-30,Growth,Annual,548.93,336.0,2027-09-01,2024-09-01,Technology,Mid-market,Northeast,Direct,False
+LN-0881,2026-09-30,Growth,Annual,495.29,336.0,2027-09-01,2024-09-01,Technology,Small,West,Partner,False
+LN-0883,2026-09-30,Growth,Annual,502.03,336.0,2027-09-01,2024-09-01,Business services,Small,West,Self-serve,False
+LN-1031,2026-09-30,Scale,Monthly,969.32,,,2025-03-01,Technology,Small,West,Referral,True
+LN-1127,2026-09-30,Growth,Monthly,522.78,,,2025-06-01,Field services,Small,Northeast,Direct,True
+LN-1139,2026-09-30,Scale,Monthly,1176.35,,,2025-06-01,Technology,Small,South,Referral,True
+LN-1141,2026-09-30,Core,Monthly,338.47,,,2025-06-01,Distribution,Mid-market,West,Partner,True
+LN-1236,2026-09-30,Core,Annual,230.98,336.0,2027-09-01,2025-09-01,Business services,Small,South,Direct,False
+LN-1238,2026-09-30,Growth,Annual,582.08,336.0,2027-09-01,2025-09-01,Field services,Mid-market,Northeast,Direct,False
+LN-1241,2026-09-30,Core,Annual,257.56,336.0,2027-09-01,2025-09-01,Technology,Small,South,Partner,False
+LN-1245,2026-09-30,Growth,Annual,590.16,336.0,2027-09-01,2025-09-01,Distribution,Mid-market,South,Self-serve,False
+LN-1246,2026-09-30,Growth,Annual,553.02,336.0,2027-09-01,2025-09-01,Distribution,Mid-market,Northeast,Direct,False
+LN-1257,2026-09-30,Growth,Monthly,597.23,,,2025-09-01,Distribution,Mid-market,South,Partner,True
+LN-1258,2026-09-30,Core,Annual,254.94,336.0,2027-09-01,2025-09-01,Manufacturing,Small,South,Referral,False
+LN-1259,2026-09-30,Core,Annual,267.35,336.0,2027-09-01,2025-09-01,Distribution,Small,Central,Referral,False
+LN-1260,2026-09-30,Core,Annual,220.12,336.0,2027-09-01,2025-09-01,Business services,Small,West,Partner,False
+LN-1263,2026-09-30,Scale,Annual,890.1,336.0,2027-09-01,2025-09-01,Business services,Mid-market,West,Self-serve,False
+LN-1338,2026-09-30,Core,Monthly,258.5,,,2025-12-01,Field services,Mid-market,West,Self-serve,True
+LN-1448,2026-09-30,Growth,Monthly,556.76,,,2026-03-01,Manufacturing,Small,Central,Direct,True
+LN-1461,2026-09-30,Growth,Monthly,517.16,,,2026-03-01,Manufacturing,Small,South,Partner,True
+LN-1672,2026-09-30,Scale,Monthly,1095.34,,,2026-09-01,Manufacturing,Upper SMB,Central,Self-serve,True
+LN-1673,2026-09-30,Growth,Monthly,521.26,,,2026-09-01,Field services,Small,West,Referral,True
+LN-1674,2026-09-30,Scale,Monthly,1292.59,,,2026-09-01,Business services,Upper SMB,Northeast,Direct,True
+LN-1675,2026-09-30,Growth,Monthly,526.45,,,2026-09-01,Manufacturing,Mid-market,South,Self-serve,True
+LN-1676,2026-09-30,Core,Monthly,263.35,,,2026-09-01,Business services,Small,West,Partner,True
+LN-1677,2026-09-30,Growth,Annual,603.34,336.0,2027-09-01,2026-09-01,Distribution,Mid-market,Central,Self-serve,False
+LN-1678,2026-09-30,Scale,Annual,978.8,336.0,2027-09-01,2026-09-01,Manufacturing,Upper SMB,West,Partner,False
+LN-1679,2026-09-30,Growth,Monthly,593.25,,,2026-09-01,Manufacturing,Mid-market,South,Referral,True
+LN-1680,2026-09-30,Core,Annual,239.2,336.0,2027-09-01,2026-09-01,Business services,Small,Northeast,Direct,False
+LN-1681,2026-09-30,Core,Annual,222.84,336.0,2027-09-01,2026-09-01,Technology,Small,West,Partner,False
+LN-1682,2026-09-30,Core,Monthly,311.2,,,2026-09-01,Technology,Small,Central,Partner,True
+LN-1683,2026-09-30,Core,Monthly,242.25,,,2026-09-01,Technology,Small,Northeast,Referral,True
+LN-1684,2026-09-30,Growth,Monthly,668.85,,,2026-09-01,Distribution,Mid-market,Central,Self-serve,True
+LN-1685,2026-09-30,Growth,Monthly,670.61,,,2026-09-01,Business services,Mid-market,West,Partner,True
+LN-1686,2026-09-30,Core,Monthly,290.28,,,2026-09-01,Manufacturing,Small,Central,Referral,True
+LN-1687,2026-09-30,Growth,Annual,486.35,336.0,2027-09-01,2026-09-01,Technology,Small,Central,Direct,False
+LN-1688,2026-09-30,Growth,Annual,554.87,336.0,2027-09-01,2026-09-01,Field services,Mid-market,Central,Direct,False
+LN-1689,2026-09-30,Scale,Annual,1263.97,336.0,2027-09-01,2026-09-01,Manufacturing,Upper SMB,South,Direct,False
+LN-1690,2026-09-30,Core,Monthly,246.85,,,2026-09-01,Manufacturing,Small,Central,Referral,True
+LN-1691,2026-09-30,Core,Monthly,292.92,,,2026-09-01,Manufacturing,Small,West,Self-serve,True
+LN-1692,2026-09-30,Core,Annual,233.94,336.0,2027-09-01,2026-09-01,Distribution,Small,South,Direct,False
+LN-1693,2026-09-30,Core,Annual,257.9,336.0,2027-09-01,2026-09-01,Business services,Small,West,Direct,False
+LN-1694,2026-09-30,Core,Monthly,254.21,,,2026-09-01,Technology,Small,South,Referral,True
+LN-1695,2026-09-30,Growth,Monthly,570.4,,,2026-09-01,Distribution,Small,West,Direct,True
+LN-1696,2026-09-30,Core,Monthly,227.17,,,2026-09-01,Technology,Small,Northeast,Referral,True
+LN-1697,2026-09-30,Growth,Annual,573.07,336.0,2027-09-01,2026-09-01,Business services,Mid-market,Central,Referral,False
+LN-1698,2026-09-30,Scale,Monthly,1211.59,,,2026-09-01,Business services,Mid-market,South,Partner,True
+LN-1699,2026-09-30,Growth,Annual,456.67,336.0,2027-09-01,2026-09-01,Technology,Mid-market,West,Direct,False
+LN-1700,2026-09-30,Core,Monthly,315.47,,,2026-09-01,Distribution,Mid-market,Central,Self-serve,True
