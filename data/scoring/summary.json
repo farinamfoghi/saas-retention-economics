@@ -1,0 +1,11 @@
+{
+  "score_date": "2026-09-30",
+  "eligible": 644,
+  "flagged": 115,
+  "expected_churns": 65.91382712876373,
+  "gross_exposure": 439820.0757428495,
+  "eligible_mrr": 369606.63,
+  "at_risk_mrr": 36651.672978570794,
+  "mean_risk": 0.10235066324342194,
+  "selected_model": "Random forest"
+}
